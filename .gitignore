@@ -1,2 +1,5 @@
 node_modules
 .env
+.DS_Store
+# Flight recorder logs, written on every run. evals/rogue-run is the one kept on purpose.
+runs/

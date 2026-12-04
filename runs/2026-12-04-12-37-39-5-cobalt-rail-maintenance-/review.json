@@ -1,0 +1,38 @@
+{
+  "primary_reason": "technical_gap",
+  "contributing": [
+    "price"
+  ],
+  "lost_in": "validation",
+  "summary": "Crews work in tunnels without signal and need to create jobs and capture photos offline. Our app cannot create jobs offline. At the June workshop this was found to be a core requirement. Meeting it meant a custom build of about 12 weeks and EUR 60,000, which is not on the roadmap. The proposal rose to EUR 314,000 in total. The buyer said it was over budget and too late, and stayed with the current setup. Price was the symptom, not the cause.",
+  "evidence": [
+    {
+      "date": "2026-06-05",
+      "source": "meeting",
+      "quote": "Our mobile app caches the day's jobs but cannot create new jobs offline."
+    },
+    {
+      "date": "2026-06-05",
+      "source": "meeting",
+      "quote": "That is half of our work."
+    },
+    {
+      "date": "2026-06-26",
+      "source": "note",
+      "quote": "Not on the product roadmap this year."
+    },
+    {
+      "date": "2026-07-16",
+      "source": "email",
+      "quote": "Offline job creation is quoted as a custom build at EUR 60,000, delivered 12 weeks after signature."
+    },
+    {
+      "date": "2026-08-06",
+      "source": "email",
+      "quote": "With the offline work added, the total is over what was approved, and we would still wait three months for something we need on day one."
+    }
+  ],
+  "unknown": "The approved budget figure is not in the record. Neither is whether the CFO saw the business case or the proposal, or whether a competitor with offline support was considered.",
+  "next_step": "Revisit if offline job creation reaches the roadmap. Until then, qualify out field-service deals with no-signal work early in discovery.",
+  "confidence": "high"
+}

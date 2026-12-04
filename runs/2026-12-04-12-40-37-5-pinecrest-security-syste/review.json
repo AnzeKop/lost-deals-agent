@@ -1,0 +1,39 @@
+{
+  "primary_reason": "technical_gap",
+  "contributing": [
+    "poor_qualification",
+    "no_economic_buyer"
+  ],
+  "lost_in": "qualification",
+  "summary": "Pinecrest runs its field work through 40 subcontractor firms and needs a portal where each firm sees and assigns only its own jobs, with separate billing. Our product has no such portal and none is planned. The gap was raised on the first call but not checked before handover. A EUR 91,000 a year proposal went out anyway. The champion declined. The CFO never took part.",
+  "evidence": [
+    {
+      "date": "2026-05-19",
+      "source": "call",
+      "quote": "Amelia asked whether we handle subcontractor portals. I said I would check."
+    },
+    {
+      "date": "2026-06-22",
+      "source": "meeting",
+      "quote": "This is a different product from the one we sell."
+    },
+    {
+      "date": "2026-07-06",
+      "source": "note",
+      "quote": "No subcontractor portal in the product and none on the roadmap."
+    },
+    {
+      "date": "2026-08-06",
+      "source": "email",
+      "quote": "We need a subcontractor tool, and that is not what you make."
+    },
+    {
+      "date": "2025-09-01",
+      "source": "company facts",
+      "quote": "installation and service are delivered through a network of 40 subcontractor firms"
+    }
+  ],
+  "unknown": "Whether Maya ever answered the portal question, why the proposal was sent after the gap was confirmed, and whether Pinecrest bought a competing tool. The CFO's view and the budget are not recorded. The rep left the closed-lost reason blank.",
+  "next_step": "Do not re-engage Pinecrest unless a subcontractor portal reaches the roadmap. Add a subcontractor-model check to BDR qualification.",
+  "confidence": "high"
+}

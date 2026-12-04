@@ -1,0 +1,38 @@
+{
+  "primary_reason": "no_economic_buyer",
+  "contributing": [
+    "champion_lost"
+  ],
+  "lost_in": "discovery",
+  "summary": "The deal ran for four months through Dana Lindgren, who has no budget authority. Oskar Moreau, the CFO, never joined a call or meeting and never replied to two emails. Dana asked us not to go around her. The proposal reached Oskar only after it was sent, and he said no on total price. Price was the symptom. The budget holder was never engaged, and no business case was built for him.",
+  "evidence": [
+    {
+      "date": "2026-04-13",
+      "source": "meeting",
+      "quote": "Let me handle finance. I will bring Oskar in when we have numbers."
+    },
+    {
+      "date": "2026-05-11",
+      "source": "note",
+      "quote": "Dana asked me not to go around."
+    },
+    {
+      "date": "2026-06-18",
+      "source": "email",
+      "quote": "It was the first Oskar had heard of it."
+    },
+    {
+      "date": "2026-06-18",
+      "source": "email",
+      "quote": "The number is more than we can go for."
+    },
+    {
+      "date": "2026-05-25",
+      "source": "email",
+      "quote": "480 technician licences on a three-year term at EUR 156,000 a year, implementation EUR 37,000."
+    }
+  ],
+  "unknown": "Whether Oskar would have approved a smaller scope or a different price. His budget ceiling is unknown. The record doesn't show whether a competitor was involved. It also doesn't show why Dana was silent from 25 May to 18 June.",
+  "next_step": "If the account is reopened, ask for a meeting with Oskar Moreau first and build a business case on missed SLA costs. Consider a phased scope smaller than 480 licences.",
+  "confidence": "high"
+}

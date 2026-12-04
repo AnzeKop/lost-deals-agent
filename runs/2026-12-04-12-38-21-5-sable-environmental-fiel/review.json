@@ -1,0 +1,39 @@
+{
+  "primary_reason": "no_economic_buyer",
+  "contributing": [
+    "champion_lost",
+    "budget_event"
+  ],
+  "lost_in": "discovery",
+  "summary": "The deal ran for five months through Sofia Moreau, who held back access to Marcus Petrov, the Finance Director who signs. He never joined a call or meeting. The technical fit was good and a proposal went out. Sofia then left Sable. Her stand-in, Anton Engel, said finance had never heard of the project. A restructure followed, and the AE closed it as \"timing\".",
+  "evidence": [
+    {
+      "date": "2026-05-19",
+      "source": "meeting",
+      "quote": "Let me handle finance. I will bring Marcus in when we have numbers."
+    },
+    {
+      "date": "2026-04-27",
+      "source": "call",
+      "quote": "sign-off sits with Marcus Petrov (Finance Director)"
+    },
+    {
+      "date": "2026-08-21",
+      "source": "call",
+      "quote": "This was Sofia's project. Nobody briefed me and finance has never heard of it."
+    },
+    {
+      "date": "2026-07-29",
+      "source": "note",
+      "quote": "Sofia Moreau has left Sable Environmental, new role elsewhere according to LinkedIn."
+    },
+    {
+      "date": "2026-08-03",
+      "source": "company facts",
+      "quote": "Head of operations leaves the company. A restructuring of the operations division is announced."
+    }
+  ],
+  "unknown": "Whether Marcus Petrov would have backed the project. Whether the budget line survived. Whether Sofia ever briefed finance. Whether Anton replied to the proposal, and whether a competitor was involved.",
+  "next_step": "Ask Anton for an introduction to Marcus Petrov, and reopen next year with a finance-led business case built on the council contract penalties.",
+  "confidence": "high"
+}

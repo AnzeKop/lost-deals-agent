@@ -1,0 +1,38 @@
+{
+  "primary_reason": "technical_gap",
+  "contributing": [
+    "price"
+  ],
+  "lost_in": "validation",
+  "summary": "Cobalt's crews work in tunnels without signal and must create jobs offline. Our app cannot do that. The technical workshop on 2026-06-05 exposed the gap, and the fix was a EUR 60,000 custom build taking 12 weeks. The proposal added it on top of the licences. Greta Brenner declined: the total exceeded the approved budget and the wait was too long. The rep logged price, but the cause was the missing capability.",
+  "evidence": [
+    {
+      "date": "2026-06-05",
+      "source": "meeting",
+      "quote": "That is half of our work."
+    },
+    {
+      "date": "2026-06-26",
+      "source": "note",
+      "quote": "Offline job creation for Cobalt Rail Maintenance would need a custom mobile build: about 12 weeks and EUR 60,000 on top."
+    },
+    {
+      "date": "2026-07-16",
+      "source": "email",
+      "quote": "Offline job creation is quoted as a custom build at EUR 60,000, delivered 12 weeks after signature."
+    },
+    {
+      "date": "2026-08-06",
+      "source": "email",
+      "quote": "With the offline work added, the total is over what was approved, and we would still wait three months for something we need on day one."
+    },
+    {
+      "date": "2026-09-04",
+      "source": "note",
+      "quote": "Closing as lost. Reason: price."
+    }
+  ],
+  "unknown": "The record doesn't show the approved budget figure. It doesn't say whether Paolo Ricci received the business case. It doesn't say whether Cobalt chose a competitor or stayed with paper. Paolo was not in the later meetings.",
+  "next_step": "Re-engage Greta Brenner and Paolo Ricci if offline job creation reaches the roadmap. Until then, don't pursue similar no-signal field accounts without checking this requirement first.",
+  "confidence": "high"
+}

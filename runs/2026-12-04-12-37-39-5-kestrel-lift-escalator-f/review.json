@@ -1,0 +1,38 @@
+{
+  "primary_reason": "no_economic_buyer",
+  "contributing": [
+    "champion_lost"
+  ],
+  "lost_in": "discovery",
+  "summary": "Elise Engel, the Operations Director, championed the deal. The pain was real (68% first-time fix) and the demo went well. But Mateo Holm, the Finance Director who holds sign-off, never took part in any call or meeting. The account executive accepted Elise's offer to handle finance, and a proposal of EUR 118,000 a year went out without Mateo involved. Elise went quiet, then parked the deal because she could not get it onto Mateo's agenda. \"No decision\" hides this.",
+  "evidence": [
+    {
+      "date": "2026-04-27",
+      "source": "meeting",
+      "quote": "Let me handle finance. I will bring Mateo in when we have numbers."
+    },
+    {
+      "date": "2026-05-25",
+      "source": "note",
+      "quote": "Mateo does not take supplier calls before a shortlist exists."
+    },
+    {
+      "date": "2026-07-02",
+      "source": "email",
+      "quote": "I could not get this onto Mateo's agenda, and without Mateo it does not move."
+    },
+    {
+      "date": "2026-04-14",
+      "source": "call",
+      "quote": "sign-off sits with Mateo Holm (Finance Director)"
+    },
+    {
+      "date": "2026-06-08",
+      "source": "email",
+      "quote": "Proposal attached: 320 technician licences on a three-year term at EUR 118,000 a year, implementation EUR 28,000."
+    }
+  ],
+  "unknown": "Whether Mateo saw the proposal, whether price was a concern, and whether the real block was his diary or a lack of interest. Elise's silence after the proposal is unexplained. No competitor information is in the record.",
+  "next_step": "Have the account executive or an executive sponsor approach Mateo Holm directly, with a business case on first-time fix rate, before reopening with Elise.",
+  "confidence": "high"
+}

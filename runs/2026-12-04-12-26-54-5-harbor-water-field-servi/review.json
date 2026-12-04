@@ -1,0 +1,33 @@
+{
+  "primary_reason": "technical_gap",
+  "contributing": [
+    "competitor"
+  ],
+  "lost_in": "validation",
+  "summary": "Harbor Water had real pain, a budget line and a COO open to a business case. At the May technical workshop it emerged that our SAP connector reads parts stock but cannot reserve parts, which the customer called defeating the point. We offered a EUR 40,000 custom build, but the architect disliked custom work during their SAP programme. Globex had the capability out of the box and won; everything else was close.",
+  "evidence": [
+    {
+      "date": "2026-05-04",
+      "source": "meeting",
+      "quote": "Without parts reservations the planners keep two screens open. That defeats the point."
+    },
+    {
+      "date": "2026-05-25",
+      "source": "note",
+      "quote": "Yara is not keen on custom work during their SAP programme."
+    },
+    {
+      "date": "2026-07-03",
+      "source": "email",
+      "quote": "We are going with Globex. Their SAP connector does parts reservations out of the box."
+    },
+    {
+      "date": "2026-07-03",
+      "source": "email",
+      "quote": "Everything else was close."
+    }
+  ],
+  "unknown": "Whether Marcus Whitfield (COO) saw the business case or the proposal; no business case is recorded and he never joined after discovery. Globex's price and the customer's reaction to our proposal are also unknown.",
+  "next_step": "Feed the parts-reservation gap to product and revisit Harbor Water when a native SAP S/4HANA reservation connector exists.",
+  "confidence": "high"
+}

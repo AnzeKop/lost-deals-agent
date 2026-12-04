@@ -1,0 +1,38 @@
+{
+  "primary_reason": "competitor",
+  "contributing": [
+    "price"
+  ],
+  "lost_in": "commercial",
+  "summary": "Pain was real, the CFO was involved, and the demo went well. After our EUR 98,000 a year proposal, Fjord renewed its ERP with Unit4 on 15 June. The renewal bundled a field service module free for two years. The CFO said ours is better but the bundle is good enough and already contracted. The champion argued for us and lost. The rep's \"price\" reason is only partly right: it was a bundle, not a capability gap.",
+  "evidence": [
+    {
+      "date": "2026-06-29",
+      "source": "call",
+      "quote": "It is not as good as yours. It is good enough, and it is already in the contract."
+    },
+    {
+      "date": "2026-07-14",
+      "source": "email",
+      "quote": "Finance has taken the bundled Unit4 module. I argued for you."
+    },
+    {
+      "date": "2026-05-11",
+      "source": "meeting",
+      "quote": "If the numbers hold, the money is there."
+    },
+    {
+      "date": "2026-06-15",
+      "source": "company facts",
+      "quote": "Renewed its ERP contract for five years."
+    },
+    {
+      "date": "2026-08-06",
+      "source": "note",
+      "quote": "Closing as lost. Reason: price. They got the ERP module for free."
+    }
+  ],
+  "unknown": "Whether the payback business case the CFO asked for was ever sent. Whether we knew about the ERP renewal before 29 June. Whether we offered any discount or response to the bundle. Whether Unit4's module covers the full requirement.",
+  "next_step": "Re-engage Irene Conti before the Unit4 free period ends (about mid-2028), and ask for her view on how well the bundled module works. Ask early in future deals about ERP renewals and bundled modules.",
+  "confidence": "medium"
+}

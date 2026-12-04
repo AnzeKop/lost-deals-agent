@@ -1,0 +1,38 @@
+{
+  "primary_reason": "competitor",
+  "contributing": [
+    "price"
+  ],
+  "lost_in": "commercial",
+  "summary": "Pain was real and the CFO, Dmitri Fischer, joined discovery. After our EUR 98,000 a year proposal (EUR 318,000 over three years), Fjord renewed its ERP contract and Unit4 bundled a field service module free for two years. Dmitri admitted ours is better but called the bundle good enough and already contracted. Finance chose it. The rep logged \"price\", but the cause was a bundled competitor, not a discount dispute.",
+  "evidence": [
+    {
+      "date": "2026-06-29",
+      "source": "call",
+      "quote": "It is not as good as yours. It is good enough, and it is already in the contract."
+    },
+    {
+      "date": "2026-07-14",
+      "source": "email",
+      "quote": "Finance has taken the bundled Unit4 module. I argued for you."
+    },
+    {
+      "date": "2026-05-11",
+      "source": "meeting",
+      "quote": "If the numbers hold, the money is there."
+    },
+    {
+      "date": "2026-06-15",
+      "source": "company facts",
+      "quote": "Renewed its ERP contract for five years."
+    },
+    {
+      "date": "2026-08-06",
+      "source": "note",
+      "quote": "They got the ERP module for free."
+    }
+  ],
+  "unknown": "Whether the business case Dmitri asked for was ever delivered. Whether we knew about the ERP renewal talks before the proposal. Whether any discount or alternative offer was tried after 29 June. No contact with Dmitri is recorded between 11 May and 29 June.",
+  "next_step": "Re-engage Irene Conti and Dmitri Fischer before the Unit4 free period ends, with a business case comparing the bundled module's gaps against our time savings.",
+  "confidence": "high"
+}

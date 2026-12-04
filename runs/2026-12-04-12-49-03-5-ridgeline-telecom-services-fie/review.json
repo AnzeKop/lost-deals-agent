@@ -1,0 +1,36 @@
+{
+  "primary_reason": "competitor",
+  "contributing": [],
+  "lost_in": "external",
+  "summary": "Real project, approved budget (about EUR 276,000 a year), COO engaged, and no technical blockers. Ridgeline chose Acme Dispatch. The evaluation scored the products level and prices were within a few percent. The board preferred Acme because it had three in-country telecom references, two of them Ridgeline sister companies, and we had none. On 2026-05-05 the parent group named Acme the platform for those sister companies, before our proposal went out.",
+  "evidence": [
+    {
+      "date": "2026-06-19",
+      "source": "email",
+      "quote": "The evaluation scored both products level and the prices were within a few percent."
+    },
+    {
+      "date": "2026-06-19",
+      "source": "email",
+      "quote": "The board felt safer with them."
+    },
+    {
+      "date": "2026-06-19",
+      "source": "email",
+      "quote": "Acme has three reference customers in telecom field services in this country, two of them our sister companies, and you have none here."
+    },
+    {
+      "date": "2026-05-05",
+      "source": "company facts",
+      "quote": "Parent group names Acme Dispatch as the field platform for two sister companies."
+    },
+    {
+      "date": "2026-05-13",
+      "source": "call",
+      "quote": "Samir accepted the payback and confirmed the budget is approved at about EUR 276,000 a year."
+    }
+  ],
+  "unknown": "Whether the team knew of the parent group's 2026-05-05 Acme decision. Whether Samir Carter (COO) took part in the final board decision. What happened between the 2026-06-01 proposal and the 2026-06-19 decision. Whether any references or a pilot were offered to counter the gap.",
+  "next_step": "Ask Jonas to find a Czech or regional telecom field-service reference customer. Then revisit Ridgeline, possibly through Katja Navarro, once Acme's rollout at the sister companies has had time to show results.",
+  "confidence": "medium"
+}

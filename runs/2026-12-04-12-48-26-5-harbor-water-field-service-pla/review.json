@@ -1,0 +1,39 @@
+{
+  "primary_reason": "technical_gap",
+  "contributing": [
+    "competitor",
+    "price"
+  ],
+  "lost_in": "validation",
+  "summary": "Harbor Water had real pain, budget and a COO who joined discovery. At the 4 May technical workshop we learned our SAP connector reads parts stock but cannot reserve parts, a stated requirement. The custom fix (8-10 weeks, ~EUR 40,000) was quoted on top of the proposal, and the enterprise architect disliked custom work during their SAP programme. Globex had it out of the box and won. The rep's \"competitor\" reason hides the gap.",
+  "evidence": [
+    {
+      "date": "2026-05-04",
+      "source": "meeting",
+      "quote": "Without parts reservations the planners keep two screens open. That defeats the point."
+    },
+    {
+      "date": "2026-05-25",
+      "source": "note",
+      "quote": "Yara is not keen on custom work during their SAP programme."
+    },
+    {
+      "date": "2026-06-15",
+      "source": "email",
+      "quote": "The custom parts reservation sync is quoted separately at EUR 40,000."
+    },
+    {
+      "date": "2026-07-03",
+      "source": "email",
+      "quote": "Their SAP connector does parts reservations out of the box. Everything else was close."
+    },
+    {
+      "date": "2026-03-12",
+      "source": "company facts",
+      "quote": "Announced a three-year SAP modernisation programme."
+    }
+  ],
+  "unknown": "Whether the business case Marcus asked for was ever delivered; Marcus is not recorded after discovery. Globex's price is unknown, as is any reply to the proposal. Whether product could have offered a parts-reservation roadmap date is unknown.",
+  "next_step": "Ask product for a date for native parts reservation in the SAP connector, and if it is credible, re-approach Sofia Hale and Marcus Whitfield.",
+  "confidence": "high"
+}

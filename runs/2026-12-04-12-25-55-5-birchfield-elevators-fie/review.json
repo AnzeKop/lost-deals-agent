@@ -1,0 +1,31 @@
+{
+  "primary_reason": "no_decision",
+  "contributing": [],
+  "lost_in": "discovery",
+  "summary": "The pain was real and the CFO, Emil Aziz, took part in the discovery and business case meetings. He did not dispute the case, but said the current process is not broken and the depot move and fleet renewal come first. There was no deadline and no cost to waiting. The proposal (EUR 104,000 a year plus EUR 25,000 implementation) went out on 15 June. On 30 June the champion, Vera Whitfield, deferred to next year. The status quo won.",
+  "evidence": [
+    {
+      "date": "2026-05-27",
+      "source": "meeting",
+      "quote": "I like it. The current process is slow but it is not broken, and I have a depot move and a fleet renewal this year. Nothing bad happens if we wait."
+    },
+    {
+      "date": "2026-04-23",
+      "source": "meeting",
+      "quote": "If the numbers hold, the money is there."
+    },
+    {
+      "date": "2026-06-30",
+      "source": "email",
+      "quote": "We have decided to stay with the current setup for now and look again next year."
+    },
+    {
+      "date": "2026-05-20",
+      "source": "company facts",
+      "quote": "Moving its headquarters and main depot during 2026."
+    }
+  ],
+  "unknown": "Whether price or the EUR 25,000 implementation cost played any part. Vera gave no reason and no reply to the proposal is recorded. Nobody tried to create urgency after the 27 May meeting. It is unclear whether the depot move took budget or only attention.",
+  "next_step": "Re-engage Vera Whitfield and Emil Aziz after the depot move, early in 2027, with a cost-of-waiting case built on the planners' lost hour each morning.",
+  "confidence": "medium"
+}

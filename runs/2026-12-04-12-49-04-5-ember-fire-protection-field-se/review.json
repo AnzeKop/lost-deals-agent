@@ -1,0 +1,36 @@
+{
+  "primary_reason": "failed_pilot",
+  "contributing": [],
+  "lost_in": "validation",
+  "summary": "The Managing Director, Paolo Jansen, asked for proof in one depot before any wider rollout. The pilot began with no written success criteria. Only 5 of 12 technicians used it, dispatchers kept the old tool running, and the depot manager was never told why it was happening. At review, Paolo said he had only an anecdote. A proposal went out anyway. Paolo declined because there were no results to justify the cost. The rep's \"price\" reason is not what the record shows.",
+  "evidence": [
+    {
+      "date": "2026-04-28",
+      "source": "meeting",
+      "quote": "Show me it works in one depot first. Then we talk about the rest."
+    },
+    {
+      "date": "2026-05-19",
+      "source": "note",
+      "quote": "No written success criteria."
+    },
+    {
+      "date": "2026-06-10",
+      "source": "note",
+      "quote": "Only 5 of 12 technicians logged in last week."
+    },
+    {
+      "date": "2026-07-01",
+      "source": "meeting",
+      "quote": "I asked for proof and I have an anecdote."
+    },
+    {
+      "date": "2026-08-12",
+      "source": "email",
+      "quote": "Without results from the pilot I cannot justify the cost. We will leave it there."
+    }
+  ],
+  "unknown": "Whether the price would have been acceptable with a successful pilot. Paolo never objected to the amount. The record does not show why adoption was low, or whether anyone replied to the proposal.",
+  "next_step": "",
+  "confidence": "high"
+}

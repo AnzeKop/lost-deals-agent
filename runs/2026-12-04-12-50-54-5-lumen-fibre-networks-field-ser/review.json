@@ -1,0 +1,38 @@
+{
+  "primary_reason": "no_economic_buyer",
+  "contributing": [
+    "competitor"
+  ],
+  "lost_in": "discovery",
+  "summary": "The deal ran through Amelia Berg, a regional operations manager who could not sign. Managing Director Tobias Varga, the budget holder, was never met despite a request in discovery. Finance brought in Acme Dispatch, whose team spent an afternoon with Tobias. Technical fit was fine. Amelia said price was not the deciding factor, so the rep's \"price\" reason is doubtful.",
+  "evidence": [
+    {
+      "date": "2026-05-04",
+      "source": "meeting",
+      "quote": "Let me handle finance. I will bring Tobias in when we have numbers."
+    },
+    {
+      "date": "2026-06-10",
+      "source": "note",
+      "quote": "We still have not met Tobias."
+    },
+    {
+      "date": "2026-07-20",
+      "source": "email",
+      "quote": "I am told price came up, but honestly the decision was made in that room."
+    },
+    {
+      "date": "2026-05-22",
+      "source": "meeting",
+      "quote": "No blockers found."
+    },
+    {
+      "date": "2026-08-14",
+      "source": "note",
+      "quote": "Closing as lost. Reason: price. Acme undercut us."
+    }
+  ],
+  "unknown": "Acme's actual price and what was discussed with Tobias. Whether Amelia ever shared our numbers with finance. Whether price was a real factor.",
+  "next_step": "If Lumen is re-engaged, ask for a direct meeting with Tobias Varga before any proposal is sent.",
+  "confidence": "high"
+}

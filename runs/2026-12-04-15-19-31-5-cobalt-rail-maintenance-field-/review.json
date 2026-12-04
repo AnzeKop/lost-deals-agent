@@ -1,0 +1,33 @@
+{
+  "primary_reason": "technical_gap",
+  "contributing": [
+    "price"
+  ],
+  "lost_in": "validation",
+  "summary": "Cobalt's crews work in tunnels without signal and need to create jobs offline. Our app cannot do that, and it is not on this year's roadmap. The proposal quoted it as a EUR 60,000 custom build delivered 12 weeks after signature. Greta Brenner said the total exceeded the approved budget and the wait conflicted with a day-one need, so they stayed as they are. Price was the symptom; the gap was the cause.",
+  "evidence": [
+    {
+      "date": "2026-06-05",
+      "source": "meeting",
+      "quote": "That is half of our work."
+    },
+    {
+      "date": "2026-06-26",
+      "source": "note",
+      "quote": "Offline job creation for Cobalt Rail Maintenance would need a custom mobile build: about 12 weeks and EUR 60,000 on top. Not on the product roadmap this year."
+    },
+    {
+      "date": "2026-07-16",
+      "source": "email",
+      "quote": "Offline job creation is quoted as a custom build at EUR 60,000, delivered 12 weeks after signature."
+    },
+    {
+      "date": "2026-08-06",
+      "source": "email",
+      "quote": "With the offline work added, the total is over what was approved, and we would still wait three months for something we need on day one."
+    }
+  ],
+  "unknown": "Whether the business case Paolo Ricci (CFO) asked for on 2026-05-15 was ever sent. Paolo never appears after discovery. The approved budget figure is not recorded. No competitor is named, and the record does not show whether Cobalt bought elsewhere.",
+  "next_step": "Re-engage Greta Brenner if offline job creation reaches the roadmap, and bring Paolo Ricci in with a payback case.",
+  "confidence": "high"
+}

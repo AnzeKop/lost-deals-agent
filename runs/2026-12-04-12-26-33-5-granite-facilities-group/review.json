@@ -1,0 +1,38 @@
+{
+  "primary_reason": "no_economic_buyer",
+  "contributing": [
+    "price"
+  ],
+  "lost_in": "discovery",
+  "summary": "Real pain (weekly missed SLA visits, spreadsheet planning) and no technical blockers. But the CFO, Oskar Moreau, who held the budget, never took part in any call or meeting. Dana Lindgren kept finance away and asked us not to go around her. The proposal (EUR 156,000 a year plus EUR 37,000 implementation) was the first Oskar saw of it, and he rejected the total. Price was the stated reason, but it was never tested with the budget holder.",
+  "evidence": [
+    {
+      "date": "2026-04-13",
+      "source": "meeting",
+      "quote": "Let me handle finance. I will bring Oskar in when we have numbers."
+    },
+    {
+      "date": "2026-05-11",
+      "source": "note",
+      "quote": "Dana asked me not to go around."
+    },
+    {
+      "date": "2026-05-25",
+      "source": "email",
+      "quote": "Proposal attached: 480 technician licences on a three-year term at EUR 156,000 a year, implementation EUR 37,000."
+    },
+    {
+      "date": "2026-06-18",
+      "source": "email",
+      "quote": "It was the first Oskar had heard of it."
+    },
+    {
+      "date": "2026-06-18",
+      "source": "email",
+      "quote": "The number is more than we can go for."
+    }
+  ],
+  "unknown": "Budget size and what price Oskar would accept. Whether a competitor or the status quo was considered. Why Dana kept finance away. Whether the 2025 results (revenue up 3%, margin flat) affected spending.",
+  "next_step": "If Granite comes back, get a meeting with the CFO, Oskar Moreau, and agree budget and a business case with him before sending any proposal. Consider a smaller first phase.",
+  "confidence": "high"
+}

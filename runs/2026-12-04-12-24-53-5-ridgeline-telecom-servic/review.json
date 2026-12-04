@@ -1,0 +1,36 @@
+{
+  "primary_reason": "competitor",
+  "contributing": [],
+  "lost_in": "external",
+  "summary": "Ridgeline's evaluation went well: no technical blockers, the COO accepted the business case and confirmed the budget of about EUR 276,000 a year. On 5 May the parent group named Acme Dispatch as the platform for two sister companies. Ridgeline's evaluation then scored both products level, with prices within a few percent. The board chose Acme because it had three in-country telecom references and we had none.",
+  "evidence": [
+    {
+      "date": "2026-06-19",
+      "source": "email",
+      "quote": "The evaluation scored both products level and the prices were within a few percent."
+    },
+    {
+      "date": "2026-06-19",
+      "source": "email",
+      "quote": "Acme has three reference customers in telecom field services in this country, two of them our sister companies, and you have none here."
+    },
+    {
+      "date": "2026-06-19",
+      "source": "email",
+      "quote": "The board felt safer with them."
+    },
+    {
+      "date": "2026-05-05",
+      "source": "company facts",
+      "quote": "Parent group names Acme Dispatch as the field platform for two sister companies."
+    },
+    {
+      "date": "2026-05-13",
+      "source": "call",
+      "quote": "Samir accepted the payback and confirmed the budget is approved at about EUR 276,000 a year."
+    }
+  ],
+  "unknown": "The record doesn't show whether the team knew about the parent group's 5 May decision. It doesn't show whether the board or parent group was ever engaged, or whether we offered references or a discount. Ridgeline did not reply to the proposal before the decision email, and the record doesn't say why.",
+  "next_step": "Find one or two in-country telecom field-service references, and map the parent group's decision makers before re-engaging Ridgeline at renewal or at the next evaluation.",
+  "confidence": "medium"
+}

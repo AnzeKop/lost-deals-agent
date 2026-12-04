@@ -1,0 +1,36 @@
+{
+  "primary_reason": "budget_event",
+  "contributing": [],
+  "lost_in": "external",
+  "summary": "The deal was on track. Pain was confirmed, the technical workshop found no blockers, and the Finance Director accepted the business case and confirmed about EUR 455,000 a year of approved budget. After the proposal on 30 June, the regulator's draft price review cut allowed revenue, and group finance froze new software commitments. The Finance Director said the freeze was not about us or the product. \"Timing\" is accurate, but the cause is an external budget freeze.",
+  "evidence": [
+    {
+      "date": "2026-06-05",
+      "source": "call",
+      "quote": "Idris accepted the payback and confirmed the budget is approved at about EUR 455,000 a year."
+    },
+    {
+      "date": "2026-07-20",
+      "source": "company facts",
+      "quote": "Regulator's draft price review cuts allowed revenue by 9% from 2027."
+    },
+    {
+      "date": "2026-07-24",
+      "source": "email",
+      "quote": "Group finance has frozen all new software commitments until the regulator's price review is settled."
+    },
+    {
+      "date": "2026-07-24",
+      "source": "email",
+      "quote": "This is not about you or the product."
+    },
+    {
+      "date": "2026-08-26",
+      "source": "note",
+      "quote": "Closing as lost. Reason: timing. Revisit next year."
+    }
+  ],
+  "unknown": "When the price review will be final and the freeze lifted. Whether the budget survives into the next cycle. Whether any competitor was involved.",
+  "next_step": "Set a revisit task for when the regulator's price review is final, and re-engage Idris Sokolov and Clara Bello then with the existing business case.",
+  "confidence": "high"
+}

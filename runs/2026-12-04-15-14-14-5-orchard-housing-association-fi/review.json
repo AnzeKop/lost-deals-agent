@@ -1,0 +1,36 @@
+{
+  "primary_reason": "security_legal",
+  "contributing": [],
+  "lost_in": "commercial",
+  "summary": "Orchard had real pain, budget and a supportive champion, and the technical workshop found no blockers. After the proposal, their legal team returned the contract demanding unlimited data-breach liability, source code escrow and 60-day termination. Orchard's counsel insisted on unlimited liability after its 2025 data-protection fine. Our counsel refused. After three legal rounds Signe was told to stop.",
+  "evidence": [
+    {
+      "date": "2026-07-07",
+      "source": "note",
+      "quote": "Orchard Housing Association legal sent our contract back with three changes"
+    },
+    {
+      "date": "2026-07-27",
+      "source": "note",
+      "quote": "Their counsel will not sign without it after last year's fine."
+    },
+    {
+      "date": "2026-08-13",
+      "source": "email",
+      "quote": "Our legal team will not move on liability and neither will yours."
+    },
+    {
+      "date": "2025-11-10",
+      "source": "company facts",
+      "quote": "Fined by the data protection regulator after a tenant data breach at a contractor."
+    },
+    {
+      "date": "2026-06-01",
+      "source": "meeting",
+      "quote": "Cleaner than I expected."
+    }
+  ],
+  "unknown": "Whether the business case and payback figures were ever sent to Owen Byrne. Whether a capped or super-capped liability option was offered. Whether Owen took part in the later legal rounds. Whether the deal went to another vendor.",
+  "next_step": "Revisit with Orchard's Finance Director and Head of IT about a capped or super-capped liability with cyber insurance, and prepare a pre-approved liability fallback for future regulated buyers.",
+  "confidence": "high"
+}

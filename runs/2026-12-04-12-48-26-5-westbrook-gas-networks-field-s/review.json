@@ -1,0 +1,36 @@
+{
+  "primary_reason": "budget_event",
+  "contributing": [],
+  "lost_in": "external",
+  "summary": "A well-qualified deal was stopped by an outside event. The pain was confirmed, IT found no blockers, and the Finance Director accepted the payback and confirmed about EUR 455,000 a year of budget. The proposal went out on 30 June. After the regulator's draft price review cut allowed revenue, group finance froze new software commitments. The rep logged \"Timing\", but the cause was the freeze.",
+  "evidence": [
+    {
+      "date": "2026-06-05",
+      "source": "call",
+      "quote": "Idris accepted the payback and confirmed the budget is approved at about EUR 455,000 a year."
+    },
+    {
+      "date": "2026-05-12",
+      "source": "meeting",
+      "quote": "Cleaner than I expected."
+    },
+    {
+      "date": "2026-07-20",
+      "source": "company facts",
+      "quote": "Regulator's draft price review cuts allowed revenue by 9% from 2027."
+    },
+    {
+      "date": "2026-07-24",
+      "source": "email",
+      "quote": "Group finance has frozen all new software commitments until the regulator's price review is settled."
+    },
+    {
+      "date": "2026-08-26",
+      "source": "note",
+      "quote": "Closing as lost. Reason: timing. Revisit next year."
+    }
+  ],
+  "unknown": "The record does not show whether a competitor was involved. It does not show when the price review will be final, or whether the freeze will lift. It does not show whether the proposal got any reaction after 30 June.",
+  "next_step": "Ask Idris Sokolov when the price review is expected to be final. Reopen the deal then, with the proposal and business case already agreed.",
+  "confidence": "high"
+}

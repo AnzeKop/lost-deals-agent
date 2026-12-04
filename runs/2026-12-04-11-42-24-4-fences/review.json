@@ -1,0 +1,44 @@
+{
+  "primary_reason": "budget_event",
+  "contributing": [
+    "no_economic_buyer",
+    "technical_gap"
+  ],
+  "lost_in": "external",
+  "summary": "The project was real and the business case worked (14-month payback). The CFO, who had to approve spend over EUR 100k, never joined a call, and Helen kept the case to herself. After the proposal on 7 July, Northgate froze all new software commitments on 23 July. Helen went quiet, then said the number was too high \"at the moment\". Price was the stated reason, but the freeze fits the timing better. The SCIM date, which product would not commit to, was an open point.",
+  "evidence": [
+    {
+      "date": "2026-07-23",
+      "source": "company facts",
+      "quote": "The group freezes all new capital and software commitments until the 2027 budget is approved."
+    },
+    {
+      "date": "2026-08-18",
+      "source": "company facts",
+      "quote": "Chief Financial Officer Milan Hartl to leave at the end of September."
+    },
+    {
+      "date": "2026-06-24",
+      "source": "call",
+      "quote": "The numbers work. I will walk Milan through it next week."
+    },
+    {
+      "date": "2026-08-12",
+      "source": "call",
+      "quote": "I cannot move this right now. It is not the product."
+    },
+    {
+      "date": "2026-08-27",
+      "source": "email",
+      "quote": "After internal discussion the number is more than we can go for at the moment."
+    },
+    {
+      "date": "2026-06-11",
+      "source": "note",
+      "quote": "Product will not put a SCIM date into a contract."
+    }
+  ],
+  "unknown": "Whether the freeze was ever explicitly cited to us, and whether Milan Hartl ever saw the proposal. The record also doesn't show whether the SCIM gap would have blocked security sign-off, or what the interim CFO thinks.",
+  "next_step": "Re-engage Helen after the 2027 budget is approved, and ask for an introduction to the interim or new CFO. Bring a written SCIM date from product.",
+  "confidence": "medium"
+}

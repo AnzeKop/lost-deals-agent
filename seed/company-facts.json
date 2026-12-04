@@ -1,0 +1,224 @@
+{
+ "northgate-utilities.example": {
+  "name": "Northgate Utilities",
+  "profile": "Northgate Utilities (northgate-utilities.example). Regulated water and gas network operator, about 6,300 employees, revenue EUR 1.24 billion in 2025.",
+  "events": [
+   {
+    "date": "2026-03-09",
+    "headline": "Regulator confirms a tighter four-hour emergency response standard from January 2027, with higher penalties for missed responses.",
+    "source": "regulator notice"
+   },
+   {
+    "date": "2026-07-23",
+    "headline": "Half-year results: operating profit down 31% after storm repair costs and an EUR 18 million regulatory fine. The group freezes all new capital and software commitments until the 2027 budget is approved.",
+    "source": "half-year report"
+   },
+   {
+    "date": "2026-08-18",
+    "headline": "Chief Financial Officer Milan Hartl to leave at the end of September. An interim CFO is appointed.",
+    "source": "press release"
+   }
+  ]
+ },
+ "granite-facilities-group.example": {
+  "name": "Granite Facilities Group",
+  "profile": "Granite Facilities Group (granite-facilities-group.example). Facilities maintenance for offices and hospitals. About 820 employees, revenue EUR 89 million in 2025.",
+  "events": [
+   {
+    "date": "2026-05-18",
+    "headline": "Annual report 2025: revenue up 3%, margin flat.",
+    "source": "annual report"
+   }
+  ]
+ },
+ "kestrel-lift-and-escalator.example": {
+  "name": "Kestrel Lift & Escalator",
+  "profile": "Kestrel Lift & Escalator (kestrel-lift-and-escalator.example). Lift and escalator service company. About 540 employees, revenue EUR 59 million in 2025.",
+  "events": [
+   {
+    "date": "2026-04-02",
+    "headline": "Opened a second service hub.",
+    "source": "press release"
+   }
+  ]
+ },
+ "lumen-fibre-networks.example": {
+  "name": "Lumen Fibre Networks",
+  "profile": "Lumen Fibre Networks (lumen-fibre-networks.example). Builds and maintains fibre broadband networks. About 1,530 employees, revenue EUR 167 million in 2025.",
+  "events": [
+   {
+    "date": "2026-06-30",
+    "headline": "Won a five-year regional fibre maintenance contract.",
+    "source": "press release"
+   }
+  ]
+ },
+ "harbor-water.example": {
+  "name": "Harbor Water",
+  "profile": "Harbor Water (harbor-water.example). Regional water company. About 1,190 employees, revenue EUR 130 million in 2025.",
+  "events": [
+   {
+    "date": "2026-03-12",
+    "headline": "Announced a three-year SAP modernisation programme.",
+    "source": "press release"
+   }
+  ]
+ },
+ "cobalt-rail-maintenance.example": {
+  "name": "Cobalt Rail Maintenance",
+  "profile": "Cobalt Rail Maintenance (cobalt-rail-maintenance.example). Track and tunnel maintenance contractor. About 950 employees, revenue EUR 104 million in 2025.",
+  "events": [
+   {
+    "date": "2026-02-20",
+    "headline": "Awarded the tunnel maintenance contract for the metro extension.",
+    "source": "trade press"
+   }
+  ]
+ },
+ "westbrook-gas-networks.example": {
+  "name": "Westbrook Gas Networks",
+  "profile": "Westbrook Gas Networks (westbrook-gas-networks.example). Regulated gas distribution network operator. About 2,380 employees, revenue EUR 259 million in 2025.",
+  "events": [
+   {
+    "date": "2026-07-20",
+    "headline": "Regulator's draft price review cuts allowed revenue by 9% from 2027.",
+    "source": "regulator notice"
+   },
+   {
+    "date": "2026-07-28",
+    "headline": "Group freezes new capital and software commitments until the price review is final.",
+    "source": "press release"
+   }
+  ]
+ },
+ "marlow-building-services.example": {
+  "name": "Marlow Building Services",
+  "profile": "Marlow Building Services (marlow-building-services.example). Heating, ventilation and electrical maintenance contractor. About 650 employees, revenue EUR 70 million in 2025.",
+  "events": [
+   {
+    "date": "2026-06-09",
+    "headline": "Halvard Group agrees to acquire Marlow Building Services.",
+    "source": "press release"
+   },
+   {
+    "date": "2026-08-01",
+    "headline": "Acquisition completed. Marlow will move onto Halvard group systems during 2027.",
+    "source": "press release"
+   }
+  ]
+ },
+ "ridgeline-telecom-services.example": {
+  "name": "Ridgeline Telecom Services",
+  "profile": "Ridgeline Telecom Services (ridgeline-telecom-services.example). Field services for mobile network operators. About 1,390 employees, revenue EUR 152 million in 2025.",
+  "events": [
+   {
+    "date": "2026-05-05",
+    "headline": "Parent group names Acme Dispatch as the field platform for two sister companies.",
+    "source": "trade press"
+   }
+  ]
+ },
+ "fjord-heat-networks.example": {
+  "name": "Fjord Heat Networks",
+  "profile": "Fjord Heat Networks (fjord-heat-networks.example). District heating operator. About 490 employees, revenue EUR 54 million in 2025.",
+  "events": [
+   {
+    "date": "2026-06-15",
+    "headline": "Renewed its ERP contract for five years.",
+    "source": "supplier case study"
+   }
+  ]
+ },
+ "orchard-housing-association.example": {
+  "name": "Orchard Housing Association",
+  "profile": "Orchard Housing Association (orchard-housing-association.example). Social housing provider with an in-house repairs team. About 700 employees, revenue EUR 76 million in 2025.",
+  "events": [
+   {
+    "date": "2025-11-10",
+    "headline": "Fined by the data protection regulator after a tenant data breach at a contractor.",
+    "source": "regulator notice"
+   }
+  ]
+ },
+ "yarrow-healthcare-estates.example": {
+  "name": "Yarrow Healthcare Estates",
+  "profile": "Yarrow Healthcare Estates (yarrow-healthcare-estates.example). Manages buildings and equipment maintenance for public hospitals. About 600 employees, revenue EUR 65 million in 2025.",
+  "events": [
+   {
+    "date": "2026-01-15",
+    "headline": "National health authority requires in-country hosting for hospital estates systems from 2026.",
+    "source": "authority guidance"
+   }
+  ]
+ },
+ "juniper-property-care.example": {
+  "name": "Juniper Property Care",
+  "profile": "Juniper Property Care (juniper-property-care.example). Property maintenance for residential landlords. About 410 employees, revenue EUR 44 million in 2025.",
+  "events": []
+ },
+ "pinecrest-security-systems.example": {
+  "name": "Pinecrest Security Systems",
+  "profile": "Pinecrest Security Systems (pinecrest-security-systems.example). Installs and services alarm and access control systems. About 440 employees, revenue EUR 48 million in 2025.",
+  "events": [
+   {
+    "date": "2025-09-01",
+    "headline": "Annual report: installation and service are delivered through a network of 40 subcontractor firms.",
+    "source": "annual report"
+   }
+  ]
+ },
+ "sable-environmental.example": {
+  "name": "Sable Environmental",
+  "profile": "Sable Environmental (sable-environmental.example). Waste collection and environmental services. About 730 employees, revenue EUR 80 million in 2025.",
+  "events": [
+   {
+    "date": "2026-08-03",
+    "headline": "Head of operations leaves the company. A restructuring of the operations division is announced.",
+    "source": "press release"
+   }
+  ]
+ },
+ "ember-fire-protection.example": {
+  "name": "Ember Fire Protection",
+  "profile": "Ember Fire Protection (ember-fire-protection.example). Inspects and maintains fire protection systems. About 870 employees, revenue EUR 94 million in 2025.",
+  "events": []
+ },
+ "alder-grid-services.example": {
+  "name": "Alder Grid Services",
+  "profile": "Alder Grid Services (alder-grid-services.example). Maintenance contractor for electricity distribution networks. About 1,670 employees, revenue EUR 181 million in 2025.",
+  "events": [
+   {
+    "date": "2026-06-01",
+    "headline": "Announced a cost reduction target of 8% for 2026.",
+    "source": "annual report"
+   }
+  ]
+ },
+ "birchfield-elevators.example": {
+  "name": "Birchfield Elevators",
+  "profile": "Birchfield Elevators (birchfield-elevators.example). Independent lift maintenance company. About 510 employees, revenue EUR 56 million in 2025.",
+  "events": [
+   {
+    "date": "2026-05-20",
+    "headline": "Moving its headquarters and main depot during 2026.",
+    "source": "press release"
+   }
+  ]
+ },
+ "tidewater-energy.example": {
+  "name": "Tidewater Energy Services",
+  "profile": "Tidewater Energy Services (tidewater-energy.example). Wind farm maintenance contractor, about 2,100 employees, revenue EUR 410 million in 2025. Part of Nordhavn Group.",
+  "events": [
+   {
+    "date": "2025-11-04",
+    "headline": "Nordhavn Group introduces a group-wide supplier security policy after a ransomware incident at a sister company: ISO 27001 certification becomes mandatory for suppliers that hold operational data.",
+    "source": "group press release"
+   },
+   {
+    "date": "2026-09-30",
+    "headline": "Tidewater names Globex as its field service platform supplier.",
+    "source": "supplier case study"
+   }
+  ]
+ }
+}

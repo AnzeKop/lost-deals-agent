@@ -1,0 +1,38 @@
+{
+  "primary_reason": "technical_gap",
+  "contributing": [
+    "security_legal"
+  ],
+  "lost_in": "validation",
+  "summary": "Pain, budget and the managing director were all in place, and the technical workshop went well. On 8 June the buyer's IT Security Lead said in-country hosting on the approved health cloud was mandatory. On 23 June we confirmed we host in Frankfurt with no in-country option planned. A proposal was still sent on 9 July, and information governance then blocked the deal. It was closed as \"no decision\", but it was lost on a hosting requirement we could not meet.",
+  "evidence": [
+    {
+      "date": "2026-06-08",
+      "source": "email",
+      "quote": "One item is mandatory for hospital estates systems: data must be hosted in this country on the approved health cloud. Please confirm."
+    },
+    {
+      "date": "2026-06-23",
+      "source": "note",
+      "quote": "We host in Frankfurt. There is no in-country option and none planned."
+    },
+    {
+      "date": "2026-06-23",
+      "source": "note",
+      "quote": "Then information governance will not approve it, whatever operations wants."
+    },
+    {
+      "date": "2026-07-27",
+      "source": "email",
+      "quote": "Information governance has not approved the hosting, and without that we cannot proceed."
+    },
+    {
+      "date": "2026-01-15",
+      "source": "company facts",
+      "quote": "National health authority requires in-country hosting for hospital estates systems from 2026."
+    }
+  ],
+  "unknown": "Whether the business case was ever delivered to Oskar Olsen, and whether he reacted to the proposal. Also unknown: whether any hosting workaround or partner option was explored, and why the hosting requirement was not found until June, after discovery and the technical workshop.",
+  "next_step": "Check whether an in-country hosting option (such as a partner on the approved health cloud) is on the roadmap. If one is, reopen with Dana Carter and Ruth Nasser. Also add a hosting check to qualification for public-health deals.",
+  "confidence": "high"
+}

@@ -1,0 +1,31 @@
+{
+  "primary_reason": "budget_event",
+  "contributing": [],
+  "lost_in": "external",
+  "summary": "Marlow had a real project, budget and engaged people, including the Managing Director. After the proposal on 1 July (EUR 132,000 a year plus EUR 32,000 implementation), Halvard Group acquired Marlow. Purchases were put on hold, and after completion on 1 August group IT mandated its own system, Globex. The rep's \"Competitor\" reason is a group mandate, not a competitive loss.",
+  "evidence": [
+    {
+      "date": "2026-07-24",
+      "source": "note",
+      "quote": "Every purchase is on hold until the deal completes."
+    },
+    {
+      "date": "2026-08-17",
+      "source": "email",
+      "quote": "Group IT runs Globex across all Halvard companies and we have been told to adopt it. The decision is out of our hands."
+    },
+    {
+      "date": "2026-06-09",
+      "source": "company facts",
+      "quote": "Halvard Group agrees to acquire Marlow Building Services."
+    },
+    {
+      "date": "2026-05-18",
+      "source": "meeting",
+      "quote": "If the numbers hold, the money is there."
+    }
+  ],
+  "unknown": "Whether the business case Emil asked for was ever delivered. Whether anyone approached Halvard group IT before the mandate. Whether Marlow's price was ever challenged.",
+  "next_step": "Re-engage Vera Volkov in mid-2027, when Marlow moves onto Halvard systems, and ask who at Halvard group IT owns the field service decision.",
+  "confidence": "high"
+}

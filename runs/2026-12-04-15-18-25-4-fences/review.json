@@ -1,0 +1,39 @@
+{
+  "primary_reason": "budget_event",
+  "contributing": [
+    "no_economic_buyer",
+    "technical_gap"
+  ],
+  "lost_in": "external",
+  "summary": "Real project with a regulatory deadline and a 14-month payback, driven by Helen Brandt. The CFO, Milan Hartl, never joined a call and never saw the numbers directly. On 23 July Northgate froze all new software commitments after a 31% profit drop and a regulatory fine, and Helen went quiet. The rep logged \"price\", but the freeze looks like the real cause. The CFO then announced he was leaving. The SCIM gap was also unresolved.",
+  "evidence": [
+    {
+      "date": "2026-07-23",
+      "source": "company facts",
+      "quote": "The group freezes all new capital and software commitments until the 2027 budget is approved."
+    },
+    {
+      "date": "2026-04-28",
+      "source": "meeting",
+      "quote": "Milan is buried in the half-year close. Let me take it to him once we have a number."
+    },
+    {
+      "date": "2026-08-12",
+      "source": "call",
+      "quote": "I cannot move this right now. It is not the product."
+    },
+    {
+      "date": "2026-08-27",
+      "source": "email",
+      "quote": "After internal discussion the number is more than we can go for at the moment."
+    },
+    {
+      "date": "2026-06-03",
+      "source": "email",
+      "quote": "I cannot sign off the security review without it."
+    }
+  ],
+  "unknown": "Whether Milan Hartl ever saw the proposal. Whether the freeze or the price was the stated reason inside Northgate. Why Helen went quiet after 16 July.",
+  "next_step": "Re-engage Helen Brandt and the interim CFO once the 2027 budget is approved, and get a direct meeting with the CFO. Resolve the SCIM contract date first.",
+  "confidence": "medium"
+}

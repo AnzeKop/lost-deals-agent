@@ -1,0 +1,38 @@
+{
+  "primary_reason": "failed_pilot",
+  "contributing": [
+    "poor_qualification"
+  ],
+  "lost_in": "validation",
+  "summary": "The pilot was lost, not the price. Managing Director Paolo Jansen asked for proof in one depot. The 12-technician pilot ran with no written success criteria, the old tool in parallel, and only 5 of 12 technicians active. The depot manager was never told why it was happening. At the July review Paolo called the evidence an anecdote. A EUR 172,000/year proposal went out anyway, and he declined for lack of pilot results. The rep logged \"price\".",
+  "evidence": [
+    {
+      "date": "2026-04-28",
+      "source": "meeting",
+      "quote": "Show me it works in one depot first. Then we talk about the rest."
+    },
+    {
+      "date": "2026-05-19",
+      "source": "note",
+      "quote": "No written success criteria."
+    },
+    {
+      "date": "2026-06-10",
+      "source": "note",
+      "quote": "Only 5 of 12 technicians logged in last week."
+    },
+    {
+      "date": "2026-07-01",
+      "source": "meeting",
+      "quote": "I asked for proof and I have an anecdote."
+    },
+    {
+      "date": "2026-08-12",
+      "source": "email",
+      "quote": "Without results from the pilot I cannot justify the cost. We will leave it there."
+    }
+  ],
+  "unknown": "Whether Paolo would see the price as acceptable once he had results. No price negotiation or competitor appears in the record. Why the pilot adoption was weak is not recorded.",
+  "next_step": "Ask Paolo Jansen whether a re-run pilot would be considered. Agree written success criteria with him first, brief the depot manager, and get dispatchers off the old tool.",
+  "confidence": "high"
+}

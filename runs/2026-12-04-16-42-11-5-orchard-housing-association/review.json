@@ -1,0 +1,38 @@
+{
+  "primary_reason": "security_legal",
+  "contributing": [
+    "budget_event"
+  ],
+  "lost_in": "commercial",
+  "summary": "Orchard had a real project, budget and a willing champion, and the Finance Director joined discovery. Technical validation went cleanly. The deal died in contract negotiation: Orchard's legal team demanded unlimited liability for data breaches, citing the fine from last year's breach, and our counsel refused. After three rounds Signe was told to stop. Business sponsors still wanted the product. No reason was entered at close.",
+  "evidence": [
+    {
+      "date": "2026-07-07",
+      "source": "note",
+      "quote": "unlimited liability for data breaches, source code escrow, and termination for convenience at 60 days"
+    },
+    {
+      "date": "2026-07-27",
+      "source": "note",
+      "quote": "Their counsel will not sign without it after last year's fine."
+    },
+    {
+      "date": "2026-08-13",
+      "source": "email",
+      "quote": "Our legal team will not move on liability and neither will yours. I have been told to stop here."
+    },
+    {
+      "date": "2025-11-10",
+      "source": "company facts",
+      "quote": "Fined by the data protection regulator after a tenant data breach at a contractor."
+    },
+    {
+      "date": "2026-05-13",
+      "source": "meeting",
+      "quote": "If the numbers hold, the money is there."
+    }
+  ],
+  "unknown": "Whether the business case Owen requested was ever delivered. Whether a liability cap or compromise was offered, or escalated to senior leadership on either side. Whether Orchard bought elsewhere or did nothing. Owen never appears after discovery.",
+  "next_step": "Ask legal for a pre-approved fallback on data-breach liability (e.g. a super-cap), and revisit Orchard with Signe and Owen once that is available.",
+  "confidence": "high"
+}

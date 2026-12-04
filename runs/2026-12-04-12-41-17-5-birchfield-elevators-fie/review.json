@@ -1,0 +1,31 @@
+{
+  "primary_reason": "no_decision",
+  "contributing": [],
+  "lost_in": "discovery",
+  "summary": "The pain was real and the CFO, Emil Aziz, took part from discovery onward. He liked the business case but said nothing bad happens if they wait, with a depot move and fleet renewal taking priority. No cost of waiting or deadline was built. Our proposal (EUR 104,000 a year plus EUR 25,000 implementation) got no reply. Vera Whitfield then said they would stay as they are and look again next year. The status quo won.",
+  "evidence": [
+    {
+      "date": "2026-05-27",
+      "source": "meeting",
+      "quote": "I like it. The current process is slow but it is not broken, and I have a depot move and a fleet renewal this year. Nothing bad happens if we wait."
+    },
+    {
+      "date": "2026-04-23",
+      "source": "meeting",
+      "quote": "If the numbers hold, the money is there."
+    },
+    {
+      "date": "2026-06-30",
+      "source": "email",
+      "quote": "We have decided to stay with the current setup for now and look again next year."
+    },
+    {
+      "date": "2026-05-20",
+      "source": "company facts",
+      "quote": "Moving its headquarters and main depot during 2026."
+    }
+  ],
+  "unknown": "Whether price influenced the decision, since the proposal got no reply. Also unknown: whether anyone tried to create urgency after the 27 May meeting, and whether the depot move truly absorbed the budget.",
+  "next_step": "Re-engage Vera Whitfield and Emil Aziz in early 2027, after the depot move, with a business case that puts a figure on the cost of the manual Monday scheduling.",
+  "confidence": "high"
+}

@@ -1,0 +1,39 @@
+{
+  "primary_reason": "budget_event",
+  "contributing": [
+    "no_economic_buyer",
+    "technical_gap"
+  ],
+  "lost_in": "external",
+  "summary": "The deal was strong through June: real regulatory pain, a champion (Helen Brandt) and a 14-month payback. On 2026-07-23 Northgate froze all new capital and software commitments after a 31% profit fall. Helen then went silent and in August said the number was more than they could go for at the moment. The rep logged \"price\", but the freeze is the cause. The CFO never joined a call, and the SCIM gap stayed open.",
+  "evidence": [
+    {
+      "date": "2026-07-23",
+      "source": "company facts",
+      "quote": "The group freezes all new capital and software commitments until the 2027 budget is approved."
+    },
+    {
+      "date": "2026-08-12",
+      "source": "call",
+      "quote": "I cannot move this right now. It is not the product."
+    },
+    {
+      "date": "2026-08-27",
+      "source": "email",
+      "quote": "After internal discussion the number is more than we can go for at the moment."
+    },
+    {
+      "date": "2026-07-15",
+      "source": "email",
+      "quote": "Milan has the business case. He asked for a one-page version with year-one cost only."
+    },
+    {
+      "date": "2026-06-11",
+      "source": "note",
+      "quote": "Product will not put a SCIM date into a contract."
+    }
+  ],
+  "unknown": "Whether Milan Hartl ever saw the full proposal or what he said about it. Whether the freeze was named to us. Whether a lower price would have got past the freeze. The CFO left at the end of September, and the record doesn't show who holds the budget now.",
+  "next_step": "Re-engage after the 2027 budget is approved, ideally with the interim CFO, and the January four-hour standard as the reason to act. Settle the SCIM date with product first.",
+  "confidence": "medium"
+}

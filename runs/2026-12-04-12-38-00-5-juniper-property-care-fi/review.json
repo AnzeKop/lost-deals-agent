@@ -1,0 +1,44 @@
+{
+  "primary_reason": "poor_qualification",
+  "contributing": [
+    "no_economic_buyer",
+    "no_decision"
+  ],
+  "lost_in": "qualification",
+  "summary": "The deal should not have reached the pipeline. At the first call there was no project, budget or deadline, and Elise Fischer could not name a signer. The BDR booked discovery anyway because the quarter was tight. Discovery found the same, and their scheduling tool had been renewed for two years. A proposal went out, and the COO, Mateo Meyer, never took part. Elise went silent after the proposal.",
+  "evidence": [
+    {
+      "date": "2026-04-06",
+      "source": "call",
+      "quote": "There is no project, no budget line and no deadline"
+    },
+    {
+      "date": "2026-04-06",
+      "source": "call",
+      "quote": "Booked discovery with Daniel anyway, the quarter is tight."
+    },
+    {
+      "date": "2026-05-06",
+      "source": "meeting",
+      "quote": "Their current scheduling tool was renewed for two more years in March."
+    },
+    {
+      "date": "2026-05-06",
+      "source": "meeting",
+      "quote": "Elise could not name who would decide."
+    },
+    {
+      "date": "2026-06-19",
+      "source": "note",
+      "quote": "Third follow-up and still nothing from Elise since the proposal."
+    },
+    {
+      "date": "2026-07-10",
+      "source": "note",
+      "quote": "Closing as lost. Reason: no decision."
+    }
+  ],
+  "unknown": "Why Elise stopped replying after the proposal. Whether Mateo Meyer (COO, budget holder) ever saw the proposal. Whether price or a competitor played a part. The record shows no objection and no outside event.",
+  "next_step": "Ask Elise who approves the budget and arrange an intro to Mateo Meyer, the COO. Revisit only near the scheduling tool's renewal in 2028, unless a funded project appears sooner.",
+  "confidence": "medium"
+}

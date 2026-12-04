@@ -1,0 +1,39 @@
+{
+  "primary_reason": "technical_gap",
+  "contributing": [
+    "security_legal",
+    "poor_qualification"
+  ],
+  "lost_in": "validation",
+  "summary": "The deal had a real pain, budget and a managing director who engaged. It stalled on hosting. The health authority required in-country hosting for hospital estates systems from 2026. We host in Frankfurt with no in-country option planned. The technical workshop missed this. It surfaced in the June security questionnaire, and information governance would not approve. A proposal went out anyway. \"No decision\" is not what happened: a hard requirement blocked the deal.",
+  "evidence": [
+    {
+      "date": "2026-01-15",
+      "source": "company facts",
+      "quote": "National health authority requires in-country hosting for hospital estates systems from 2026."
+    },
+    {
+      "date": "2026-06-08",
+      "source": "email",
+      "quote": "One item is mandatory for hospital estates systems: data must be hosted in this country on the approved health cloud. Please confirm."
+    },
+    {
+      "date": "2026-06-23",
+      "source": "note",
+      "quote": "We host in Frankfurt. There is no in-country option and none planned."
+    },
+    {
+      "date": "2026-06-23",
+      "source": "note",
+      "quote": "Then information governance will not approve it, whatever operations wants."
+    },
+    {
+      "date": "2026-07-27",
+      "source": "email",
+      "quote": "Information governance has not approved the hosting, and without that we cannot proceed."
+    }
+  ],
+  "unknown": "Whether Jonas replied to the hosting question, why the proposal was sent after the blocker was known, whether the business case was ever delivered, and whether Yarrow chose another vendor or did nothing.",
+  "next_step": "Tell product whether an in-country hosting option is planned. Reopen with Dana Carter and Oskar Olsen only if one is, and add the hosting requirement to the qualification checklist for public health accounts.",
+  "confidence": "high"
+}

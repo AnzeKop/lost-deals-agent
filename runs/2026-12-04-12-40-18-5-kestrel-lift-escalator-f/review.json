@@ -1,0 +1,31 @@
+{
+  "primary_reason": "no_economic_buyer",
+  "contributing": [],
+  "lost_in": "discovery",
+  "summary": "Real pain (68% first-time fix) and a good demo, but the deal ran only through Elise Engel, the Operations Director, who could not sign. Mateo Holm, the Finance Director and budget holder, never took part. Elise gated access to him, and his office refused supplier calls. After the proposal went out, Elise went quiet, then parked the deal because she could not get it onto Mateo's agenda. Logged as \"no decision\", but the buyer was never engaged.",
+  "evidence": [
+    {
+      "date": "2026-04-27",
+      "source": "meeting",
+      "quote": "Let me handle finance. I will bring Mateo in when we have numbers."
+    },
+    {
+      "date": "2026-05-25",
+      "source": "note",
+      "quote": "Mateo does not take supplier calls before a shortlist exists."
+    },
+    {
+      "date": "2026-06-19",
+      "source": "note",
+      "quote": "Third follow-up and still nothing from Elise since the proposal."
+    },
+    {
+      "date": "2026-07-02",
+      "source": "email",
+      "quote": "I could not get this onto Mateo's agenda, and without Mateo it does not move."
+    }
+  ],
+  "unknown": "Whether Mateo Holm ever saw the proposal, what he thinks of the EUR 118,000 price, and whether the budget line mentioned at qualification was real.",
+  "next_step": "Re-approach later with a finance-focused business case, and have the AE's manager or an executive sponsor seek a direct meeting with Mateo Holm rather than going through Elise.",
+  "confidence": "high"
+}

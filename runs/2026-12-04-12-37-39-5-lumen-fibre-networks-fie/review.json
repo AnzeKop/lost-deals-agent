@@ -1,0 +1,38 @@
+{
+  "primary_reason": "no_economic_buyer",
+  "contributing": [
+    "competitor"
+  ],
+  "lost_in": "discovery",
+  "summary": "The deal ran through Amelia Berg, a regional operations manager who could not sign. Managing Director Tobias Varga, who holds the budget, never joined any call or meeting. Amelia said she would handle finance herself. Finance brought in Acme Dispatch, whose team spent an afternoon with Tobias. Finance chose Acme on 2026-07-20. The rep entered price, but the buyer says the decision was made in that room.",
+  "evidence": [
+    {
+      "date": "2026-05-04",
+      "source": "meeting",
+      "quote": "Let me handle finance. I will bring Tobias in when we have numbers."
+    },
+    {
+      "date": "2026-06-10",
+      "source": "note",
+      "quote": "We still have not met Tobias."
+    },
+    {
+      "date": "2026-07-20",
+      "source": "email",
+      "quote": "I am told price came up, but honestly the decision was made in that room."
+    },
+    {
+      "date": "2026-07-20",
+      "source": "email",
+      "quote": "Their team spent an afternoon with Tobias, who has never met yours."
+    },
+    {
+      "date": "2026-05-22",
+      "source": "meeting",
+      "quote": "No blockers found."
+    }
+  ],
+  "unknown": "Acme's price and whether it was lower than ours. What was said in the Acme session. Whether Tobias ever saw our proposal, which was sent only to Amelia. Why the AE accepted Amelia's gatekeeping after 2026-05-04.",
+  "next_step": "Ask Amelia for an introduction to Tobias Varga. Revisit when the Acme contract comes up for review, and get the Managing Director into the first meeting.",
+  "confidence": "high"
+}

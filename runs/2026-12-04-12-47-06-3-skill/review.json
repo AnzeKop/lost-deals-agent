@@ -1,0 +1,44 @@
+{
+  "primary_reason": "no_economic_buyer",
+  "contributing": [
+    "price",
+    "technical_gap"
+  ],
+  "lost_in": "discovery",
+  "summary": "Helen Brandt, Head of Field Operations, championed the deal, but CFO Milan Hartl, who signs above EUR 100k, never took part in any call or meeting. Helen kept access to him and passed on only a year-one cost page (EUR 507,000). She then went quiet and declined the number. The rep logged price, but the price was never discussed with the budget holder. An open SCIM commitment also stayed unresolved.",
+  "evidence": [
+    {
+      "date": "2026-04-28",
+      "source": "meeting",
+      "quote": "Milan is buried in the half-year close. Let me take it to him once we have a number. He trusts my judgment on operations tools."
+    },
+    {
+      "date": "2026-06-24",
+      "source": "call",
+      "quote": "Let me do the first pass alone, he prefers that."
+    },
+    {
+      "date": "2026-08-12",
+      "source": "call",
+      "quote": "I cannot move this right now. It is not the product."
+    },
+    {
+      "date": "2026-08-12",
+      "source": "call",
+      "quote": "It has not got that far."
+    },
+    {
+      "date": "2026-08-27",
+      "source": "email",
+      "quote": "After internal discussion the number is more than we can go for at the moment."
+    },
+    {
+      "date": "2026-06-11",
+      "source": "note",
+      "quote": "Product will not put a SCIM date into a contract. Best they will give is 'targeted for Q1, best effort'."
+    }
+  ],
+  "unknown": "What the \"internal discussion\" was, and whether Milan or the investment committee ever saw the proposal. Also unknown: whether a competitor or budget change was involved, and whether anyone answered Ravi's SCIM request. The company facts tool was not available.",
+  "next_step": "When Jonas re-contacts Helen in the autumn, ask for a direct meeting with CFO Milan Hartl before any repricing. Also get a written answer from product on the SCIM date.",
+  "confidence": "medium"
+}

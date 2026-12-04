@@ -1,0 +1,39 @@
+{
+  "primary_reason": "technical_gap",
+  "contributing": [
+    "poor_qualification",
+    "no_economic_buyer"
+  ],
+  "lost_in": "qualification",
+  "summary": "Pinecrest runs its field work through about 40 subcontractor firms and needs a portal where each firm sees and assigns only its own jobs, with separate billing. Our product schedules employed technicians and has no such portal, and none is planned. This was raised on the first call, but the deal went on to a proposal anyway. The buyer declined, saying we don't make what they need. The CFO never took part.",
+  "evidence": [
+    {
+      "date": "2026-06-22",
+      "source": "meeting",
+      "quote": "This is a different product from the one we sell."
+    },
+    {
+      "date": "2026-07-06",
+      "source": "note",
+      "quote": "No subcontractor portal in the product and none on the roadmap."
+    },
+    {
+      "date": "2026-07-21",
+      "source": "email",
+      "quote": "Subcontractor firms would each need a named licence, with no separate portal."
+    },
+    {
+      "date": "2026-08-06",
+      "source": "email",
+      "quote": "We need a subcontractor tool, and that is not what you make."
+    },
+    {
+      "date": "2025-09-01",
+      "source": "company facts",
+      "quote": "installation and service are delivered through a network of 40 subcontractor firms"
+    }
+  ],
+  "unknown": "Whether any competitor was chosen. Whether the CFO, Tobias Ortega, was ever contacted. The rep left the lost reason blank. The reason for sending a proposal after the fit gap was confirmed.",
+  "next_step": "Don't re-engage unless a subcontractor portal reaches the roadmap. Qualify out subcontractor-model prospects at the first call.",
+  "confidence": "high"
+}

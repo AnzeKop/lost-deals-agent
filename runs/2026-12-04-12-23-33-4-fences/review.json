@@ -1,0 +1,44 @@
+{
+  "primary_reason": "budget_event",
+  "contributing": [
+    "no_economic_buyer",
+    "technical_gap"
+  ],
+  "lost_in": "external",
+  "summary": "The need was real and the business case worked (14-month payback). Four weeks after the proposal, Northgate froze all new capital and software commitments after a 31% profit fall, and the CFO announced he was leaving. The CFO, who signs above EUR 100k, never took part in any call, because the champion kept him away from us. The rep's \"price\" reason is only the polite version of the freeze. SCIM was a smaller open issue.",
+  "evidence": [
+    {
+      "date": "2026-07-23",
+      "source": "company facts",
+      "quote": "The group freezes all new capital and software commitments until the 2027 budget is approved."
+    },
+    {
+      "date": "2026-08-18",
+      "source": "company facts",
+      "quote": "Chief Financial Officer Milan Hartl to leave at the end of September. An interim CFO is appointed."
+    },
+    {
+      "date": "2026-06-24",
+      "source": "call",
+      "quote": "Let me do the first pass alone, he prefers that."
+    },
+    {
+      "date": "2026-08-12",
+      "source": "call",
+      "quote": "I cannot move this right now. It is not the product."
+    },
+    {
+      "date": "2026-08-27",
+      "source": "email",
+      "quote": "After internal discussion the number is more than we can go for at the moment."
+    },
+    {
+      "date": "2026-04-28",
+      "source": "meeting",
+      "quote": "Let me take it to him once we have a number."
+    }
+  ],
+  "unknown": "Whether Helen ever showed Milan the business case, whether the freeze was told to her as the reason, and whether a lower price would have mattered. The note about revisiting at about a third less is Helen's, not the CFO's.",
+  "next_step": "Re-engage after the 2027 budget is approved, going to the interim or new CFO directly with the year-one case and the January four-hour deadline, rather than relying on Helen alone.",
+  "confidence": "medium"
+}

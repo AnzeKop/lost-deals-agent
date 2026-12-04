@@ -1,0 +1,38 @@
+{
+  "primary_reason": "no_economic_buyer",
+  "contributing": [
+    "price"
+  ],
+  "lost_in": "discovery",
+  "summary": "The pain was real and the technical fit was clean, but the CFO, Oskar Moreau, who holds the budget, never took part in any call or meeting. The champion, Dana Lindgren, kept finance away and asked us not to go around her. A EUR 156,000-per-year proposal reached the CFO cold and he rejected it on total cost. Price was the stated reason, but the deal was lost because the budget holder was never engaged.",
+  "evidence": [
+    {
+      "date": "2026-04-13",
+      "source": "meeting",
+      "quote": "Let me handle finance. I will bring Oskar in when we have numbers."
+    },
+    {
+      "date": "2026-05-11",
+      "source": "note",
+      "quote": "Emailed Oskar Moreau (Chief Financial Officer) twice to introduce the business case. No reply. Dana asked me not to go around."
+    },
+    {
+      "date": "2026-05-25",
+      "source": "email",
+      "quote": "Proposal attached: 480 technician licences on a three-year term at EUR 156,000 a year, implementation EUR 37,000."
+    },
+    {
+      "date": "2026-06-18",
+      "source": "email",
+      "quote": "It was the first Oskar had heard of it. Oskar looked at the total and said no. The number is more than we can go for."
+    },
+    {
+      "date": "2026-04-27",
+      "source": "meeting",
+      "quote": "Cleaner than I expected."
+    }
+  ],
+  "unknown": "Oskar's actual budget limit, whether a smaller scope or different terms would have been accepted, and why Dana went silent for three weeks after the proposal. No competitor is mentioned.",
+  "next_step": "If the account is revisited, get a meeting with the CFO before sending any pricing. Build a business case around the cost of missed SLA visits, and offer a smaller first phase.",
+  "confidence": "high"
+}

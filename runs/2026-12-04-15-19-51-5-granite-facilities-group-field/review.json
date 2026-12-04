@@ -1,0 +1,39 @@
+{
+  "primary_reason": "no_economic_buyer",
+  "contributing": [
+    "price",
+    "champion_lost"
+  ],
+  "lost_in": "discovery",
+  "summary": "The pain was real and the technical fit was clean, but the CFO, Oskar Moreau, who held the budget, never took part in any call or meeting. Dana Lindgren kept finance access to herself and asked us not to go around her. The proposal reached Oskar for the first time after it was sent, and he rejected the total. Price was the stated reason, but the budget holder was never engaged earlier.",
+  "evidence": [
+    {
+      "date": "2026-04-13",
+      "source": "meeting",
+      "quote": "Let me handle finance. I will bring Oskar in when we have numbers."
+    },
+    {
+      "date": "2026-05-11",
+      "source": "note",
+      "quote": "Dana asked me not to go around."
+    },
+    {
+      "date": "2026-06-18",
+      "source": "email",
+      "quote": "It was the first Oskar had heard of it."
+    },
+    {
+      "date": "2026-06-18",
+      "source": "email",
+      "quote": "The number is more than we can go for."
+    },
+    {
+      "date": "2026-04-27",
+      "source": "meeting",
+      "quote": "No blockers found."
+    }
+  ],
+  "unknown": "What budget Oskar would accept, whether any discount or phasing was offered, and whether a competitor was involved. The record has no reply to the proposal beyond Dana's email, and no direct word from Oskar.",
+  "next_step": "If the account is reopened, get a meeting with the CFO, Oskar Moreau, before any new proposal. Build the business case around the cost of the missed SLA visits.",
+  "confidence": "high"
+}

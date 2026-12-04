@@ -1,0 +1,38 @@
+{
+  "primary_reason": "failed_pilot",
+  "contributing": [
+    "poor_qualification"
+  ],
+  "lost_in": "validation",
+  "summary": "The budget holder, Paolo Jansen, said at discovery he wanted proof in one depot first. The pilot ran with no written success criteria, weak adoption (5 of 12 technicians active), and the depot manager uninformed. At the July review Paolo had no proof of value and Greta wanted to extend. We sent a full 510-licence proposal anyway. Paolo declined for lack of results. Price was entered, but he never objected to price.",
+  "evidence": [
+    {
+      "date": "2026-04-28",
+      "source": "meeting",
+      "quote": "Show me it works in one depot first. Then we talk about the rest."
+    },
+    {
+      "date": "2026-05-19",
+      "source": "note",
+      "quote": "No written success criteria."
+    },
+    {
+      "date": "2026-06-10",
+      "source": "note",
+      "quote": "Only 5 of 12 technicians logged in last week."
+    },
+    {
+      "date": "2026-07-01",
+      "source": "meeting",
+      "quote": "I asked for proof and I have an anecdote."
+    },
+    {
+      "date": "2026-08-12",
+      "source": "email",
+      "quote": "Without results from the pilot I cannot justify the cost."
+    }
+  ],
+  "unknown": "Whether the pricing was ever discussed or compared; why adoption was low (product fit or rollout); any competitor involvement.",
+  "next_step": "Reopen with Paolo Jansen only if a re-run pilot has written success criteria agreed with him, depot manager briefing and a usage target.",
+  "confidence": "high"
+}

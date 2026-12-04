@@ -1,0 +1,13 @@
+[
+  { "key": "no_economic_buyer", "label": "No economic buyer", "when": "Nobody with authority over the budget ever took part in a call or meeting. The deal ran through people who could not sign." },
+  { "key": "champion_lost", "label": "Champion lost", "when": "The person driving the deal on the buyer's side left, moved or lost influence, and nobody else carried it." },
+  { "key": "no_decision", "label": "No decision", "when": "A budget holder was involved and nothing blocked the deal, but there was no pressing reason to act. The status quo won." },
+  { "key": "budget_event", "label": "Budget event", "when": "The money was taken away by something outside the deal: a spending freeze, bad results, a reorganisation, an acquisition." },
+  { "key": "price", "label": "Price", "when": "Our price or commercial terms were higher than the buyer would accept." },
+  { "key": "competitor", "label": "Competitor", "when": "They chose another vendor, or the module of a vendor they already use, for a reason other than something we could not do: references, relationship, a bundle." },
+  { "key": "technical_gap", "label": "Technical gap", "when": "A requirement we could not meet: a missing capability, integration or deployment option. Use this even when the buyer then picks a competitor that has it." },
+  { "key": "security_legal", "label": "Security or legal", "when": "Stopped by a security review, a compliance policy or contract terms: certifications, hosting rules, liability." },
+  { "key": "failed_pilot", "label": "Failed pilot", "when": "A pilot or proof of concept did not produce a result the buyer could act on." },
+  { "key": "poor_qualification", "label": "Poor qualification", "when": "The deal should not have been in the pipeline: no real project, budget or decision maker, or a buyer we do not serve." },
+  { "key": "unclear", "label": "Unclear", "when": "The record does not show why the deal was lost." }
+]

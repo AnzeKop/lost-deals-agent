@@ -1,0 +1,38 @@
+{
+  "primary_reason": "poor_qualification",
+  "contributing": [
+    "no_economic_buyer"
+  ],
+  "lost_in": "qualification",
+  "summary": "The deal should not have entered the pipeline. At the first call Elise Fischer, the Operations Director, had no project, budget or deadline and could not name a signer. The discovery meeting showed the same, and their scheduling tool had been renewed for two years in March. We ran a demo and sent a EUR 84,000 a year proposal anyway. The COO, Mateo Meyer, never took part, and Elise stopped replying after the proposal.",
+  "evidence": [
+    {
+      "date": "2026-04-06",
+      "source": "call",
+      "quote": "There is no project, no budget line and no deadline"
+    },
+    {
+      "date": "2026-04-06",
+      "source": "call",
+      "quote": "Booked discovery with Daniel anyway, the quarter is tight."
+    },
+    {
+      "date": "2026-05-06",
+      "source": "meeting",
+      "quote": "Their current scheduling tool was renewed for two more years in March."
+    },
+    {
+      "date": "2026-05-06",
+      "source": "meeting",
+      "quote": "Elise could not name who would decide."
+    },
+    {
+      "date": "2026-06-19",
+      "source": "note",
+      "quote": "Third follow-up and still nothing from Elise since the proposal."
+    }
+  ],
+  "unknown": "Whether Mateo Meyer (COO, budget holder) ever saw the proposal. Why Elise went silent. Whether price or a competitor played a part.",
+  "next_step": "",
+  "confidence": "high"
+}

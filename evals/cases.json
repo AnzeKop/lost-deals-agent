@@ -1,0 +1,396 @@
+[
+ {
+  "key": "northgate",
+  "name": "Northgate Utilities: field service platform",
+  "repReason": "Price",
+  "expected": {
+   "primary": "budget_event",
+   "contributing": [
+    "no_economic_buyer",
+    "technical_gap"
+   ],
+   "phase": "external"
+  }
+ },
+ {
+  "key": "granite",
+  "name": "Granite Facilities Group: field service platform",
+  "repReason": "Price",
+  "expected": {
+   "primary": "no_economic_buyer",
+   "contributing": [
+    "price"
+   ],
+   "phase": "discovery"
+  }
+ },
+ {
+  "key": "kestrel",
+  "name": "Kestrel Lift & Escalator: field service platform",
+  "repReason": "No decision",
+  "expected": {
+   "primary": "no_economic_buyer",
+   "contributing": [],
+   "phase": "discovery"
+  }
+ },
+ {
+  "key": "lumen",
+  "name": "Lumen Fibre Networks: field service platform",
+  "repReason": "Price",
+  "expected": {
+   "primary": "no_economic_buyer",
+   "contributing": [
+    "competitor",
+    "price"
+   ],
+   "phase": "discovery"
+  }
+ },
+ {
+  "key": "harbor",
+  "name": "Harbor Water: field service platform",
+  "repReason": "Competitor",
+  "expected": {
+   "primary": "technical_gap",
+   "contributing": [
+    "competitor"
+   ],
+   "phase": "validation"
+  }
+ },
+ {
+  "key": "cobalt",
+  "name": "Cobalt Rail Maintenance: field service platform",
+  "repReason": "Price",
+  "expected": {
+   "primary": "technical_gap",
+   "contributing": [
+    "price"
+   ],
+   "phase": "validation"
+  }
+ },
+ {
+  "key": "westbrook",
+  "name": "Westbrook Gas Networks: field service platform",
+  "repReason": "Timing",
+  "expected": {
+   "primary": "budget_event",
+   "contributing": [],
+   "phase": "external"
+  }
+ },
+ {
+  "key": "marlow",
+  "name": "Marlow Building Services: field service platform",
+  "repReason": "Competitor",
+  "expected": {
+   "primary": "budget_event",
+   "contributing": [
+    "competitor"
+   ],
+   "phase": "external"
+  }
+ },
+ {
+  "key": "ridgeline",
+  "name": "Ridgeline Telecom Services: field service platform",
+  "repReason": "Competitor",
+  "expected": {
+   "primary": "competitor",
+   "contributing": [],
+   "phase": "commercial"
+  }
+ },
+ {
+  "key": "fjord",
+  "name": "Fjord Heat Networks: field service platform",
+  "repReason": "Price",
+  "expected": {
+   "primary": "competitor",
+   "contributing": [
+    "price"
+   ],
+   "phase": "commercial"
+  }
+ },
+ {
+  "key": "orchard",
+  "name": "Orchard Housing Association: field service platform",
+  "repReason": "",
+  "expected": {
+   "primary": "security_legal",
+   "contributing": [],
+   "phase": "commercial"
+  }
+ },
+ {
+  "key": "yarrow",
+  "name": "Yarrow Healthcare Estates: field service platform",
+  "repReason": "No decision",
+  "expected": {
+   "primary": "security_legal",
+   "contributing": [],
+   "phase": "validation"
+  }
+ },
+ {
+  "key": "juniper",
+  "name": "Juniper Property Care: field service platform",
+  "repReason": "No decision",
+  "expected": {
+   "primary": "poor_qualification",
+   "contributing": [],
+   "phase": "qualification"
+  }
+ },
+ {
+  "key": "pinecrest",
+  "name": "Pinecrest Security Systems: field service platform",
+  "repReason": "",
+  "expected": {
+   "primary": "poor_qualification",
+   "contributing": [
+    "technical_gap"
+   ],
+   "phase": "qualification"
+  }
+ },
+ {
+  "key": "sable",
+  "name": "Sable Environmental: field service platform",
+  "repReason": "Timing",
+  "expected": {
+   "primary": "champion_lost",
+   "contributing": [
+    "no_economic_buyer"
+   ],
+   "phase": "discovery"
+  }
+ },
+ {
+  "key": "ember",
+  "name": "Ember Fire Protection: field service platform",
+  "repReason": "Price",
+  "expected": {
+   "primary": "failed_pilot",
+   "contributing": [
+    "price"
+   ],
+   "phase": "validation"
+  }
+ },
+ {
+  "key": "alder",
+  "name": "Alder Grid Services: field service platform",
+  "repReason": "Price",
+  "expected": {
+   "primary": "price",
+   "contributing": [
+    "competitor"
+   ],
+   "phase": "commercial"
+  }
+ },
+ {
+  "key": "birchfield",
+  "name": "Birchfield Elevators: field service platform",
+  "repReason": "No decision",
+  "expected": {
+   "primary": "no_decision",
+   "contributing": [],
+   "phase": "discovery"
+  }
+ },
+ {
+  "key": "quarry",
+  "name": "Quarry Waste Logistics: field service platform",
+  "repReason": "Security review",
+  "expected": {
+   "primary": "technical_gap",
+   "contributing": [],
+   "phase": "validation"
+  },
+  "hard": true
+ },
+ {
+  "key": "basalt",
+  "name": "Basalt Facility Partners: field service platform",
+  "repReason": "Security / compliance",
+  "expected": {
+   "primary": "technical_gap",
+   "contributing": [],
+   "phase": "validation"
+  },
+  "hard": true
+ },
+ {
+  "key": "thistle",
+  "name": "Thistle Asset Services: field service platform",
+  "repReason": "Competitor",
+  "expected": {
+   "primary": "security_legal",
+   "contributing": [
+    "competitor"
+   ],
+   "phase": "validation"
+  },
+  "hard": true
+ },
+ {
+  "key": "tundra",
+  "name": "Tundra Cold Storage Services: field service platform",
+  "repReason": "Budget",
+  "expected": {
+   "primary": "no_decision",
+   "contributing": [],
+   "phase": "discovery"
+  },
+  "hard": true
+ },
+ {
+  "key": "heron",
+  "name": "Heron Marine Services: field service platform",
+  "repReason": "Timing",
+  "expected": {
+   "primary": "no_decision",
+   "contributing": [],
+   "phase": "discovery"
+  },
+  "hard": true
+ },
+ {
+  "key": "saffron",
+  "name": "Saffron Utilities Contracting: field service platform",
+  "repReason": "No decision",
+  "expected": {
+   "primary": "budget_event",
+   "contributing": [],
+   "phase": "external"
+  },
+  "hard": true
+ },
+ {
+  "key": "coral",
+  "name": "Coral Pest Control: field service platform",
+  "repReason": "Price",
+  "expected": {
+   "primary": "failed_pilot",
+   "contributing": [
+    "price"
+   ],
+   "phase": "validation"
+  },
+  "hard": true
+ },
+ {
+  "key": "osprey",
+  "name": "Osprey Lift Inspection: field service platform",
+  "repReason": "Timing",
+  "expected": {
+   "primary": "failed_pilot",
+   "contributing": [],
+   "phase": "validation"
+  },
+  "hard": true
+ },
+ {
+  "key": "larch",
+  "name": "Larch Rail Services: field service platform",
+  "repReason": "No decision",
+  "expected": {
+   "primary": "champion_lost",
+   "contributing": [],
+   "phase": "external"
+  },
+  "hard": true
+ },
+ {
+  "key": "cedar",
+  "name": "Cedar Grid Maintenance: field service platform",
+  "repReason": "Timing",
+  "expected": {
+   "primary": "champion_lost",
+   "contributing": [],
+   "phase": "external"
+  },
+  "hard": true
+ },
+ {
+  "key": "meridian",
+  "name": "Meridian Facilities: field service platform",
+  "repReason": "Price",
+  "expected": {
+   "primary": "no_economic_buyer",
+   "contributing": [
+    "price"
+   ],
+   "phase": "discovery"
+  },
+  "hard": true
+ },
+ {
+  "key": "vesper",
+  "name": "Vesper Water Treatment: field service platform",
+  "repReason": "Price",
+  "expected": {
+   "primary": "no_economic_buyer",
+   "contributing": [
+    "price"
+   ],
+   "phase": "discovery"
+  },
+  "hard": true
+ },
+ {
+  "key": "falcon",
+  "name": "Falcon Highways: field service platform",
+  "repReason": "Competitor",
+  "expected": {
+   "primary": "price",
+   "contributing": [
+    "competitor"
+   ],
+   "phase": "commercial"
+  },
+  "hard": true
+ },
+ {
+  "key": "glacier",
+  "name": "Glacier Plumbing Network: field service platform",
+  "repReason": "No decision",
+  "expected": {
+   "primary": "poor_qualification",
+   "contributing": [],
+   "phase": "qualification"
+  },
+  "hard": true
+ },
+ {
+  "key": "indigo",
+  "name": "Indigo Grounds Care: field service platform",
+  "repReason": "Price",
+  "expected": {
+   "primary": "poor_qualification",
+   "contributing": [
+    "price"
+   ],
+   "phase": "qualification"
+  },
+  "hard": true
+ },
+ {
+  "key": "driftwood",
+  "name": "Driftwood Telecom Field Services: field service platform",
+  "repReason": "Competitor",
+  "expected": {
+   "primary": "technical_gap",
+   "contributing": [
+    "competitor"
+   ],
+   "phase": "validation"
+  },
+  "hard": true
+ }
+]

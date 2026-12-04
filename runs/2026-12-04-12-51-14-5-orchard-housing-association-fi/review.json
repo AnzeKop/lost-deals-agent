@@ -1,0 +1,36 @@
+{
+  "primary_reason": "security_legal",
+  "contributing": [],
+  "lost_in": "commercial",
+  "summary": "Orchard had a real problem, a budget and a finance director involved. The technical workshop found no blockers and a proposal went out on 2026-06-19. Orchard's legal team then asked for unlimited liability for data breaches, source code escrow and 60-day termination. Our counsel refused unlimited liability. Orchard's counsel insisted on it after the 2025 data protection fine. After three rounds Signe was told to stop. The rep left the loss reason blank.",
+  "evidence": [
+    {
+      "date": "2026-07-27",
+      "source": "note",
+      "quote": "Their counsel will not sign without it after last year's fine."
+    },
+    {
+      "date": "2026-08-13",
+      "source": "email",
+      "quote": "Our legal team will not move on liability and neither will yours."
+    },
+    {
+      "date": "2026-05-13",
+      "source": "meeting",
+      "quote": "If the numbers hold, the money is there."
+    },
+    {
+      "date": "2025-11-10",
+      "source": "company facts",
+      "quote": "Fined by the data protection regulator after a tenant data breach at a contractor."
+    },
+    {
+      "date": "2026-06-01",
+      "source": "meeting",
+      "quote": "Cleaner than I expected."
+    }
+  ],
+  "unknown": "Whether our side ever offered a middle position, such as a super-cap or cyber insurance. Whether the business case Owen asked for was delivered. Who told Signe to stop.",
+  "next_step": "Ask legal to agree a fallback position on data-breach liability, such as a higher cap backed by insurance, before any re-approach. Revisit Orchard in a later budget cycle.",
+  "confidence": "high"
+}

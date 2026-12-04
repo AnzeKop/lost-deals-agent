@@ -1,0 +1,36 @@
+{
+  "primary_reason": "security_legal",
+  "contributing": [],
+  "lost_in": "commercial",
+  "summary": "Pain, budget and technical fit were all confirmed. The finance director attended discovery and said the money was there. After the proposal, Orchard's legal team asked for unlimited liability for data breaches, source code escrow and 60-day termination. Our counsel refused unlimited liability. Orchard's counsel would not sign without it, citing the 2025 data protection fine. Both sides held firm and the champion was told to stop.",
+  "evidence": [
+    {
+      "date": "2026-07-27",
+      "source": "note",
+      "quote": "Their counsel will not sign without it after last year's fine."
+    },
+    {
+      "date": "2026-08-13",
+      "source": "email",
+      "quote": "Our legal team will not move on liability and neither will yours. I have been told to stop here."
+    },
+    {
+      "date": "2026-05-13",
+      "source": "meeting",
+      "quote": "If the numbers hold, the money is there."
+    },
+    {
+      "date": "2026-06-01",
+      "source": "meeting",
+      "quote": "Cleaner than I expected."
+    },
+    {
+      "date": "2025-11-10",
+      "source": "company facts",
+      "quote": "Fined by the data protection regulator after a tenant data breach at a contractor."
+    }
+  ],
+  "unknown": "Whether a middle ground on liability (a higher cap, insurance) was ever offered. Who told Signe to stop. Whether the business case was delivered. Orchard's reaction to the proposal price. The rep left the closed-lost reason blank.",
+  "next_step": "Ask legal to prepare a pre-approved fallback on data breach liability (a super-cap backed by insurance). Revisit with Signe and Owen Byrne, the finance director, once the regulator fine is further in the past.",
+  "confidence": "high"
+}

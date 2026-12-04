@@ -1,0 +1,39 @@
+{
+  "primary_reason": "technical_gap",
+  "contributing": [
+    "security_legal",
+    "poor_qualification"
+  ],
+  "lost_in": "validation",
+  "summary": "Real pain and budget existed, and the Managing Director joined discovery. The technical workshop found no blockers. Then the IT Security Lead's questionnaire raised a mandatory in-country health-cloud hosting rule, which the authority set in January 2026. We have no in-country hosting and none planned. A proposal still went out on 9 July. Information governance did not approve, and the deal closed as \"no decision\". The real cause was a hosting gap that the workshop missed.",
+  "evidence": [
+    {
+      "date": "2026-01-15",
+      "source": "company facts",
+      "quote": "National health authority requires in-country hosting for hospital estates systems from 2026."
+    },
+    {
+      "date": "2026-06-08",
+      "source": "email",
+      "quote": "One item is mandatory for hospital estates systems: data must be hosted in this country on the approved health cloud. Please confirm."
+    },
+    {
+      "date": "2026-06-23",
+      "source": "note",
+      "quote": "Then information governance will not approve it, whatever operations wants."
+    },
+    {
+      "date": "2026-07-27",
+      "source": "email",
+      "quote": "Information governance has not approved the hosting, and without that we cannot proceed."
+    },
+    {
+      "date": "2026-08-19",
+      "source": "note",
+      "quote": "Closing as lost. Reason: no decision."
+    }
+  ],
+  "unknown": "Whether the business case was ever delivered to the Managing Director. Whether a hosting partner or roadmap option was explored. Whether any competitor was chosen. Why the proposal was sent after the hosting blocker was known.",
+  "next_step": "Reopen only if an in-country health-cloud hosting option becomes available; meanwhile, add the in-country hosting requirement to qualification for public-hospital deals.",
+  "confidence": "high"
+}

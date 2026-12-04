@@ -1,0 +1,39 @@
+{
+  "primary_reason": "no_economic_buyer",
+  "contributing": [
+    "price",
+    "security_legal"
+  ],
+  "lost_in": "discovery",
+  "summary": "The deal ran through Helen Brandt, who could not sign. A deal of this size needs CFO Milan Hartl's approval and the investment committee's. Milan was never on a call or meeting, and Helen refused every request for access. When Helen took the EUR 507,000 year-one number to him alone, she went quiet and then said it was too much. The SCIM identity gap was never resolved, which added friction. Price was the stated reason, but nobody tested the value case with the budget holder.",
+  "evidence": [
+    {
+      "date": "2026-04-28",
+      "source": "meeting",
+      "quote": "Let me take it to him once we have a number. He trusts my judgment on operations tools."
+    },
+    {
+      "date": "2026-08-12",
+      "source": "call",
+      "quote": "It has not got that far."
+    },
+    {
+      "date": "2026-08-27",
+      "source": "email",
+      "quote": "After internal discussion the number is more than we can go for at the moment."
+    },
+    {
+      "date": "2026-06-24",
+      "source": "call",
+      "quote": "The numbers work. I will walk Milan through it next week."
+    },
+    {
+      "date": "2026-06-03",
+      "source": "email",
+      "quote": "I cannot sign off the security review without it."
+    }
+  ],
+  "unknown": "What Milan or the investment committee actually said or decided. Whether a budget event or an internal constraint sat behind Helen's silence. Whether the open SCIM point played any part in the decision.",
+  "next_step": "Ask Helen for a meeting with Milan Hartl this autumn, before any re-pricing, and bring the penalty-versus-cost case directly to him.",
+  "confidence": "medium"
+}

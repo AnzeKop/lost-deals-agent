@@ -1,0 +1,34 @@
+{
+  "primary_reason": "technical_gap",
+  "contributing": [
+    "poor_qualification",
+    "no_economic_buyer"
+  ],
+  "lost_in": "qualification",
+  "summary": "Pinecrest delivers all work through 40 subcontractor firms and needs a portal where each firm sees its own jobs and bills separately. Our product schedules employed technicians only, with no such portal and none planned. The BDR heard this at the first call, but the deal still went to discovery and a EUR 91,000 a year proposal. Amelia Byrne declined on product fit. The CFO never took part.",
+  "evidence": [
+    {
+      "date": "2026-05-19",
+      "source": "call",
+      "quote": "Pinecrest Security Systems does not employ technicians."
+    },
+    {
+      "date": "2026-06-22",
+      "source": "meeting",
+      "quote": "This is a different product from the one we sell."
+    },
+    {
+      "date": "2026-07-06",
+      "source": "note",
+      "quote": "No subcontractor portal in the product and none on the roadmap."
+    },
+    {
+      "date": "2026-08-06",
+      "source": "email",
+      "quote": "We need a subcontractor tool, and that is not what you make."
+    }
+  ],
+  "unknown": "Why a proposal was sent after the architect confirmed the gap. Whether the CFO, Tobias Ortega, ever saw it. Any budget or competitor details. No reason was entered by the rep.",
+  "next_step": "Close the account as not a fit for now. Revisit only if a subcontractor portal reaches the roadmap, and add a subcontractor-model check to BDR qualification.",
+  "confidence": "high"
+}

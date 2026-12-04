@@ -1,0 +1,38 @@
+{
+  "primary_reason": "price",
+  "contributing": [
+    "competitor"
+  ],
+  "lost_in": "commercial",
+  "summary": "The deal was well qualified. The COO attended, accepted the payback, and confirmed a budget of about EUR 335,000 a year. The technical workshop found no blockers. Our proposal matched the budget exactly. Acme Dispatch then came in EUR 60,000 a year cheaper for the same scope. The COO said \"Match it and it is yours.\" Our floor was 10% off list and the VP of Sales declined to go lower. The buyer took the lower offer.",
+  "evidence": [
+    {
+      "date": "2026-05-26",
+      "source": "call",
+      "quote": "confirmed the budget is approved at about EUR 335,000 a year"
+    },
+    {
+      "date": "2026-06-30",
+      "source": "call",
+      "quote": "Acme Dispatch is EUR 60,000 a year lower for the same scope. Match it and it is yours."
+    },
+    {
+      "date": "2026-06-30",
+      "source": "call",
+      "quote": "Our floor is 10% off list. Took it to our VP of sales: no."
+    },
+    {
+      "date": "2026-07-17",
+      "source": "email",
+      "quote": "we have gone with the lower offer. There was nothing wrong with your product or your team."
+    },
+    {
+      "date": "2026-06-01",
+      "source": "company facts",
+      "quote": "Announced a cost reduction target of 8% for 2026."
+    }
+  ],
+  "unknown": "The record does not show how much Acme Dispatch's implementation cost, or whether it differed. It does not show whether the 2026-06-01 cost-reduction target drove the price pressure. It does not show whether any concession short of matching the price, such as a shorter term or lower implementation fee, was tried.",
+  "next_step": "Ask Idris Ward to reconsider at the renewal or the next budget cycle. Agree in advance what discount level the VP of Sales will approve against Acme Dispatch.",
+  "confidence": "high"
+}

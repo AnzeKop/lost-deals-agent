@@ -1,0 +1,39 @@
+{
+  "primary_reason": "no_economic_buyer",
+  "contributing": [
+    "technical_gap",
+    "price"
+  ],
+  "lost_in": "discovery",
+  "summary": "The deal ran through Helen Brandt, who could recommend but not sign. Milan Hartl, the CFO who signs above EUR 100k, never joined a call or meeting. Helen kept him away, and he only saw a one-page year-one cost figure. Helen then went quiet and declined the number. An open SCIM gap, which product would not commit to in the contract, also stayed unresolved. Price was the stated reason, but nobody ever tested it with the CFO.",
+  "evidence": [
+    {
+      "date": "2026-04-14",
+      "source": "call",
+      "quote": "Milan is the signature."
+    },
+    {
+      "date": "2026-06-24",
+      "source": "call",
+      "quote": "Let me do the first pass alone, he prefers that."
+    },
+    {
+      "date": "2026-07-15",
+      "source": "email",
+      "quote": "Milan has the business case. He asked for a one-page version with year-one cost only."
+    },
+    {
+      "date": "2026-06-11",
+      "source": "note",
+      "quote": "Product will not put a SCIM date into a contract."
+    },
+    {
+      "date": "2026-08-27",
+      "source": "email",
+      "quote": "After internal discussion the number is more than we can go for at the moment."
+    }
+  ],
+  "unknown": "Whether Milan ever read the business case, and what was said in the internal discussion. Why Helen said she could not move the deal. Whether a competitor or a budget change was involved. No company facts were available to check outside events.",
+  "next_step": "If the account is revisited in the autumn, ask Helen for a direct meeting with Milan Hartl before sending any new pricing.",
+  "confidence": "medium"
+}

@@ -1,0 +1,39 @@
+{
+  "primary_reason": "no_economic_buyer",
+  "contributing": [
+    "competitor",
+    "poor_qualification"
+  ],
+  "lost_in": "discovery",
+  "summary": "The deal ran through Amelia Berg, a champion who could not sign. Managing Director Tobias Varga, who holds the budget, never met our team despite requests. Amelia said she would handle finance. Acme Dispatch, brought in by finance, spent an afternoon with Tobias, and finance chose Acme. Technical fit was fine. Price came up but, per Amelia, was not the deciding factor.",
+  "evidence": [
+    {
+      "date": "2026-05-04",
+      "source": "meeting",
+      "quote": "Let me handle finance. I will bring Tobias in when we have numbers."
+    },
+    {
+      "date": "2026-06-10",
+      "source": "note",
+      "quote": "We still have not met Tobias."
+    },
+    {
+      "date": "2026-07-20",
+      "source": "email",
+      "quote": "Their team spent an afternoon with Tobias, who has never met yours."
+    },
+    {
+      "date": "2026-07-20",
+      "source": "email",
+      "quote": "I am told price came up, but honestly the decision was made in that room."
+    },
+    {
+      "date": "2026-05-22",
+      "source": "meeting",
+      "quote": "No blockers found."
+    }
+  ],
+  "unknown": "Acme's actual price and terms, and whether it undercut us. The record also doesn't show why finance brought Acme in, or what Tobias said.",
+  "next_step": "Ask Amelia Berg for an intro to Tobias Varga and stay in touch, as Acme's contract may be reviewed. On future deals, require a meeting with the budget holder before sending a proposal.",
+  "confidence": "high"
+}

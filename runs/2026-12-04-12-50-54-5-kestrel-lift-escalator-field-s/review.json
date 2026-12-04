@@ -1,0 +1,36 @@
+{
+  "primary_reason": "no_economic_buyer",
+  "contributing": [],
+  "lost_in": "discovery",
+  "summary": "The pain was real (68% first-time fix rate, budget line, demo went well), but the Finance Director, Mateo Holm, who holds sign-off, never took part in any call or meeting. The champion, Elise Engel, said she would handle finance. The account executive's attempt to reach him on 25 May was blocked. The proposal went to Elise only. She could not get it onto his agenda and parked it. The rep logged \"no decision\", but the deal had no access to the budget holder.",
+  "evidence": [
+    {
+      "date": "2026-04-27",
+      "source": "meeting",
+      "quote": "Let me handle finance. I will bring Mateo in when we have numbers."
+    },
+    {
+      "date": "2026-05-25",
+      "source": "note",
+      "quote": "Mateo does not take supplier calls before a shortlist exists."
+    },
+    {
+      "date": "2026-06-08",
+      "source": "email",
+      "quote": "Proposal attached: 320 technician licences on a three-year term at EUR 118,000 a year, implementation EUR 28,000."
+    },
+    {
+      "date": "2026-07-02",
+      "source": "email",
+      "quote": "I could not get this onto Mateo's agenda, and without Mateo it does not move."
+    },
+    {
+      "date": "2026-04-14",
+      "source": "call",
+      "quote": "sign-off sits with Mateo Holm (Finance Director)"
+    }
+  ],
+  "unknown": "Whether Mateo ever saw the proposal, what he thinks of the price, and whether the budget line still exists. The two accounts of why he could not be reached conflict (shortlist rule versus his diary). Elise's silence from 8 to 19 June is unexplained.",
+  "next_step": "Ask a senior sponsor on our side to approach Mateo Holm directly, with a business case built on the 68% first-time fix rate, before any re-engagement through Elise.",
+  "confidence": "high"
+}

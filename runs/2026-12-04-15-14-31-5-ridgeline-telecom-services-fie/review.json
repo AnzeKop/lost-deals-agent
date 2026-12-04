@@ -1,0 +1,31 @@
+{
+  "primary_reason": "competitor",
+  "contributing": [],
+  "lost_in": "external",
+  "summary": "Ridgeline had real pain, an approved budget of about EUR 276,000 a year, and the COO accepted the business case. There were no technical blockers. On 2026-05-05 the parent group named Acme Dispatch as the field platform for two sister companies. The evaluation then scored both products level, with prices within a few percent. The board chose Acme because it had local telecom references, including those sister companies, and we had none in the country.",
+  "evidence": [
+    {
+      "date": "2026-06-19",
+      "source": "email",
+      "quote": "The board felt safer with them."
+    },
+    {
+      "date": "2026-06-19",
+      "source": "email",
+      "quote": "The evaluation scored both products level and the prices were within a few percent."
+    },
+    {
+      "date": "2026-05-05",
+      "source": "company facts",
+      "quote": "Parent group names Acme Dispatch as the field platform for two sister companies."
+    },
+    {
+      "date": "2026-04-24",
+      "source": "meeting",
+      "quote": "Cleaner than I expected."
+    }
+  ],
+  "unknown": "Whether the sister-company decision on 2026-05-05 was known to us or discussed with Ridgeline. Whether anyone tried to give the board references or talk to the board directly. Whether any reply to the proposal came before 2026-06-19.",
+  "next_step": "Find a telecom field-services reference customer in Czechia and look at the sister companies' Acme rollouts. Re-approach Katja when those rollouts are due for review.",
+  "confidence": "high"
+}

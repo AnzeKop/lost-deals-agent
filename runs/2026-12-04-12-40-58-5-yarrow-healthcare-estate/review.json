@@ -1,0 +1,39 @@
+{
+  "primary_reason": "technical_gap",
+  "contributing": [
+    "security_legal",
+    "poor_qualification"
+  ],
+  "lost_in": "validation",
+  "summary": "Real pain, budget and a Managing Director open to the business case. Operations liked the product and the technical workshop found no blockers. But the buyer's mandatory in-country health-cloud hosting requirement, in force since January 2026, could not be met: we host only in Frankfurt, with no plan for more. Information governance would not approve it. A proposal was still sent in July, and the deal was closed as \"no decision\".",
+  "evidence": [
+    {
+      "date": "2026-06-08",
+      "source": "email",
+      "quote": "One item is mandatory for hospital estates systems: data must be hosted in this country on the approved health cloud. Please confirm."
+    },
+    {
+      "date": "2026-06-23",
+      "source": "note",
+      "quote": "We host in Frankfurt. There is no in-country option and none planned."
+    },
+    {
+      "date": "2026-06-23",
+      "source": "note",
+      "quote": "Then information governance will not approve it, whatever operations wants."
+    },
+    {
+      "date": "2026-07-27",
+      "source": "email",
+      "quote": "Information governance has not approved the hosting, and without that we cannot proceed."
+    },
+    {
+      "date": "2026-01-15",
+      "source": "company facts",
+      "quote": "National health authority requires in-country hosting for hospital estates systems from 2026."
+    }
+  ],
+  "unknown": "Whether the business case was delivered, whether anyone from information governance was ever in contact, and whether Yarrow chose another vendor or did nothing. The hosting question was not raised until June, so it is unclear whether it was asked earlier.",
+  "next_step": "Re-engage only if in-country health-cloud hosting becomes available; add a hosting and data-residency check to qualification for public health accounts.",
+  "confidence": "high"
+}

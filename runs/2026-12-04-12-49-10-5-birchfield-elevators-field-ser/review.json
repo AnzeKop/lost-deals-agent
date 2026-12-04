@@ -1,0 +1,36 @@
+{
+  "primary_reason": "no_decision",
+  "contributing": [],
+  "lost_in": "discovery",
+  "summary": "The CFO, Emil Aziz, took part in discovery and the business case and did not dispute the numbers. He saw no urgency: the process was slow but working, and a depot move and fleet renewal were competing for attention. Discovery never established a cost of waiting or a deadline. We sent a proposal anyway, and on 30 June Vera Whitfield said they would stay with the current setup. The status quo won.",
+  "evidence": [
+    {
+      "date": "2026-05-27",
+      "source": "meeting",
+      "quote": "I like it. The current process is slow but it is not broken, and I have a depot move and a fleet renewal this year. Nothing bad happens if we wait."
+    },
+    {
+      "date": "2026-04-23",
+      "source": "meeting",
+      "quote": "If the numbers hold, the money is there."
+    },
+    {
+      "date": "2026-06-30",
+      "source": "email",
+      "quote": "We have decided to stay with the current setup for now and look again next year."
+    },
+    {
+      "date": "2026-06-15",
+      "source": "email",
+      "quote": "Proposal attached: 300 technician licences on a three-year term at EUR 104,000 a year, implementation EUR 25,000."
+    },
+    {
+      "date": "2026-05-20",
+      "source": "company facts",
+      "quote": "Moving its headquarters and main depot during 2026."
+    }
+  ],
+  "unknown": "Whether Vera or Emil had other reasons, such as the proposal price, as no reply to the proposal is recorded. Also unknown: whether anyone followed up after the 27 May meeting, and when the depot move happens.",
+  "next_step": "Re-engage Vera Whitfield and Emil Aziz in early 2027, after the depot move, with a cost-of-waiting case for the weekly manual scheduling.",
+  "confidence": "high"
+}

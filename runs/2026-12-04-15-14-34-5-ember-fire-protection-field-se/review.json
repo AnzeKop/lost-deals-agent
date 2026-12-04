@@ -1,0 +1,43 @@
+{
+  "primary_reason": "failed_pilot",
+  "contributing": [
+    "champion_lost"
+  ],
+  "lost_in": "validation",
+  "summary": "The managing director, who holds the budget, said at discovery he wanted proof in one depot first. The pilot ran with no written success criteria. Adoption was low (5 of 12 technicians), the old tool ran in parallel, and the depot manager was not told why the pilot was happening. At review the MD called the result an anecdote. A proposal went out anyway, and he declined because there were no results. Price was never raised, so the rep's reason does not fit.",
+  "evidence": [
+    {
+      "date": "2026-04-28",
+      "source": "meeting",
+      "quote": "Show me it works in one depot first. Then we talk about the rest."
+    },
+    {
+      "date": "2026-05-19",
+      "source": "note",
+      "quote": "No written success criteria."
+    },
+    {
+      "date": "2026-06-10",
+      "source": "note",
+      "quote": "Only 5 of 12 technicians logged in last week."
+    },
+    {
+      "date": "2026-07-01",
+      "source": "meeting",
+      "quote": "I asked for proof and I have an anecdote."
+    },
+    {
+      "date": "2026-08-12",
+      "source": "email",
+      "quote": "Without results from the pilot I cannot justify the cost. We will leave it there."
+    },
+    {
+      "date": "2026-09-12",
+      "source": "note",
+      "quote": "Closing as lost. Reason: price."
+    }
+  ],
+  "unknown": "Whether the buyer would have objected to the price. The record has no price discussion. It also doesn't show why adoption was low, or whether Greta kept pushing after the July review.",
+  "next_step": "Offer Paolo Jansen a short, re-scoped pilot with written success criteria agreed by him, a briefed depot manager, and old-tool parallel running stopped.",
+  "confidence": "high"
+}

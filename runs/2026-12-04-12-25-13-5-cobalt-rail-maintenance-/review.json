@@ -1,0 +1,33 @@
+{
+  "primary_reason": "technical_gap",
+  "contributing": [
+    "price"
+  ],
+  "lost_in": "validation",
+  "summary": "Cobalt had real pain and a CFO who said budget was there if the numbers held. At the June technical workshop it emerged that our app cannot create jobs offline, which tunnel crews need for half their work. Fixing it needs a custom build (12 weeks, EUR 60,000, not on roadmap). The proposal added it on top, pushing the total over budget with a three-month wait. Greta Brenner declined. Price was the symptom; the gap was the cause.",
+  "evidence": [
+    {
+      "date": "2026-06-05",
+      "source": "meeting",
+      "quote": "Our mobile app caches the day's jobs but cannot create new jobs offline."
+    },
+    {
+      "date": "2026-06-05",
+      "source": "meeting",
+      "quote": "That is half of our work."
+    },
+    {
+      "date": "2026-06-26",
+      "source": "note",
+      "quote": "Offline job creation for Cobalt Rail Maintenance would need a custom mobile build: about 12 weeks and EUR 60,000 on top."
+    },
+    {
+      "date": "2026-08-06",
+      "source": "email",
+      "quote": "With the offline work added, the total is over what was approved, and we would still wait three months for something we need on day one."
+    }
+  ],
+  "unknown": "Whether a competitor with offline support was considered. Whether the business case the CFO requested was ever delivered. The CFO's own view of the final proposal, since he was only in the discovery meeting for 15 minutes.",
+  "next_step": "Re-engage Greta Brenner if offline job creation reaches the roadmap, and raise the offline requirement with product now.",
+  "confidence": "high"
+}

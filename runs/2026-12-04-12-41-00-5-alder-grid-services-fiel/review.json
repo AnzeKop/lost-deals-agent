@@ -1,0 +1,33 @@
+{
+  "primary_reason": "price",
+  "contributing": [
+    "competitor"
+  ],
+  "lost_in": "commercial",
+  "summary": "The deal was qualified well. The COO, who holds the budget, joined the discovery and business-case calls and approved about EUR 335,000 a year. The technical workshop found no blockers. After the 12 June proposal, the COO said Acme Dispatch was EUR 60,000 a year cheaper for the same scope. Our discount floor was 10% and the VP of Sales declined to go lower. The buyer chose the lower offer.",
+  "evidence": [
+    {
+      "date": "2026-06-30",
+      "source": "call",
+      "quote": "Acme Dispatch is EUR 60,000 a year lower for the same scope. Match it and it is yours."
+    },
+    {
+      "date": "2026-06-30",
+      "source": "call",
+      "quote": "Our floor is 10% off list. Took it to our VP of sales: no."
+    },
+    {
+      "date": "2026-07-17",
+      "source": "email",
+      "quote": "we have gone with the lower offer. There was nothing wrong with your product or your team."
+    },
+    {
+      "date": "2026-05-26",
+      "source": "call",
+      "quote": "confirmed the budget is approved at about EUR 335,000 a year"
+    }
+  ],
+  "unknown": "Whether the 1 June 8% cost-reduction target pushed the COO to favour the cheaper offer is not shown. The record also doesn't show Acme Dispatch's actual price or terms, or what discount the VP would have accepted.",
+  "next_step": "Ask the VP of Sales to review the discount floor for deals where the buyer has a like-for-like quote. Then re-approach the COO ahead of the next budget cycle.",
+  "confidence": "high"
+}

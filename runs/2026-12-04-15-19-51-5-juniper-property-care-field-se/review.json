@@ -1,0 +1,39 @@
+{
+  "primary_reason": "poor_qualification",
+  "contributing": [
+    "no_economic_buyer",
+    "no_decision"
+  ],
+  "lost_in": "qualification",
+  "summary": "The deal had no real project from the first call. Elise Fischer had no budget, no deadline and no named decision-maker, and their scheduling tool was renewed for two years in March. The BDR booked discovery anyway because the quarter was tight. A demo went well and a EUR 84,000 per year proposal went out. The COO, Mateo Meyer, never joined any activity. Elise went silent after the proposal.",
+  "evidence": [
+    {
+      "date": "2026-04-06",
+      "source": "call",
+      "quote": "There is no project, no budget line and no deadline: \"we are looking at what is out there.\""
+    },
+    {
+      "date": "2026-04-06",
+      "source": "call",
+      "quote": "Booked discovery with Daniel anyway, the quarter is tight."
+    },
+    {
+      "date": "2026-05-06",
+      "source": "meeting",
+      "quote": "Elise could not name who would decide. Their current scheduling tool was renewed for two more years in March."
+    },
+    {
+      "date": "2026-06-05",
+      "source": "email",
+      "quote": "Proposal attached: 240 technician licences on a three-year term at EUR 84,000 a year, implementation EUR 20,000."
+    },
+    {
+      "date": "2026-06-19",
+      "source": "note",
+      "quote": "Third follow-up and still nothing from Elise since the proposal."
+    }
+  ],
+  "unknown": "Whether Mateo Meyer (COO, budget holder) ever knew about the deal. Whether Elise saw the proposal, or whether price played a part. No buyer reply after the demo is recorded.",
+  "next_step": "Do not chase now. Re-engage around the two-year scheduling tool renewal, about early 2028, and get Mateo Meyer (COO) involved first.",
+  "confidence": "high"
+}

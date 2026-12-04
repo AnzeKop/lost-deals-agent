@@ -1,0 +1,39 @@
+{
+  "primary_reason": "technical_gap",
+  "contributing": [
+    "security_legal",
+    "poor_qualification"
+  ],
+  "lost_in": "validation",
+  "summary": "Yarrow had real pain, a budget line and an engaged managing director. The technical workshop went well. Then IT security said in-country hosting on the approved health cloud was mandatory. We host in Frankfurt with no in-country option planned. Information governance would not approve, and a proposal was still sent. The deal stalled and was closed as \"no decision\", but the cause was a hosting requirement we could not meet.",
+  "evidence": [
+    {
+      "date": "2026-06-08",
+      "source": "email",
+      "quote": "One item is mandatory for hospital estates systems: data must be hosted in this country on the approved health cloud. Please confirm."
+    },
+    {
+      "date": "2026-06-23",
+      "source": "note",
+      "quote": "We host in Frankfurt. There is no in-country option and none planned."
+    },
+    {
+      "date": "2026-06-23",
+      "source": "note",
+      "quote": "Then information governance will not approve it, whatever operations wants."
+    },
+    {
+      "date": "2026-07-27",
+      "source": "email",
+      "quote": "Information governance has not approved the hosting, and without that we cannot proceed."
+    },
+    {
+      "date": "2026-01-15",
+      "source": "company facts",
+      "quote": "National health authority requires in-country hosting for hospital estates systems from 2026."
+    }
+  ],
+  "unknown": "Whether the business case Oskar asked for was ever delivered. Whether any hosting workaround was explored, and why the proposal was sent after the blocker was known. The record has no buyer reply to the proposal.",
+  "next_step": "Re-engage Dana only if product can offer in-country hosting on the approved health cloud. Until then, qualify hosting requirements in the first call for public-health buyers.",
+  "confidence": "high"
+}

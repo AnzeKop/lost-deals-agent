@@ -1,0 +1,44 @@
+{
+  "primary_reason": "technical_gap",
+  "contributing": [
+    "security_legal",
+    "poor_qualification"
+  ],
+  "lost_in": "validation",
+  "summary": "Pain was real, budget existed and the Managing Director said the money was there. Integration checked out. But the buyer's mandatory requirement is in-country hosting on the approved health cloud, and we host only in Frankfurt with nothing planned. Information governance refused approval. A proposal was sent anyway on 2026-07-09 and the deal stalled. The rep's \"no decision\" hides a hosting gap.",
+  "evidence": [
+    {
+      "date": "2026-06-08",
+      "source": "email",
+      "quote": "One item is mandatory for hospital estates systems: data must be hosted in this country on the approved health cloud. Please confirm."
+    },
+    {
+      "date": "2026-06-23",
+      "source": "note",
+      "quote": "We host in Frankfurt. There is no in-country option and none planned."
+    },
+    {
+      "date": "2026-06-23",
+      "source": "note",
+      "quote": "Then information governance will not approve it, whatever operations wants."
+    },
+    {
+      "date": "2026-07-27",
+      "source": "email",
+      "quote": "Information governance has not approved the hosting, and without that we cannot proceed."
+    },
+    {
+      "date": "2026-05-04",
+      "source": "meeting",
+      "quote": "If the numbers hold, the money is there."
+    },
+    {
+      "date": "2026-01-15",
+      "source": "company facts",
+      "quote": "National health authority requires in-country hosting for hospital estates systems from 2026."
+    }
+  ],
+  "unknown": "Whether the business case Oskar requested was ever delivered, whether he reacted to the proposal, and whether the buyer looked at other vendors. Hosting was not asked about until the buyer's questionnaire on 2026-06-08.",
+  "next_step": "Revisit only if an in-country hosting option on the approved health cloud becomes available. Meanwhile, add the hosting requirement to qualification for public health accounts.",
+  "confidence": "high"
+}

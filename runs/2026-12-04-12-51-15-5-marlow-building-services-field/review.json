@@ -1,0 +1,38 @@
+{
+  "primary_reason": "budget_event",
+  "contributing": [
+    "competitor"
+  ],
+  "lost_in": "external",
+  "summary": "The deal was healthy: pain confirmed, budget line existed, the demo went well, and the managing director said the money was there. Halvard Group's acquisition of Marlow (announced June, completed 1 August) froze purchases. Group IT then mandated Globex across all Halvard companies, so the decision left Marlow's hands. Globex is the result of the acquisition, not a head-to-head loss.",
+  "evidence": [
+    {
+      "date": "2026-05-18",
+      "source": "meeting",
+      "quote": "If the numbers hold, the money is there."
+    },
+    {
+      "date": "2026-07-24",
+      "source": "note",
+      "quote": "Every purchase is on hold until the deal completes."
+    },
+    {
+      "date": "2026-08-17",
+      "source": "email",
+      "quote": "Group IT runs Globex across all Halvard companies and we have been told to adopt it."
+    },
+    {
+      "date": "2026-08-17",
+      "source": "email",
+      "quote": "The decision is out of our hands."
+    },
+    {
+      "date": "2026-06-09",
+      "source": "company facts",
+      "quote": "Halvard Group agrees to acquire Marlow Building Services."
+    }
+  ],
+  "unknown": "Whether the business case Emil asked for was delivered, whether Halvard Group IT would consider exceptions, and any reply to the proposal. Marlow is to move onto Halvard systems in 2027.",
+  "next_step": "Re-engage Vera after the 2027 migration planning starts, and find the Halvard Group IT decision maker to check whether field service is in scope for Globex.",
+  "confidence": "high"
+}
